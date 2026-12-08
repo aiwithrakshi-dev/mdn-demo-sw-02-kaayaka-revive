@@ -1,0 +1,269 @@
+/* Campaigns owns its internal layout; shared shell gutters and theme tokens remain unchanged. */
+.ops-campaign-page {
+  display: grid;
+  gap: var(--section-gap);
+  min-width: 0;
+}
+.ops-campaign-page :is(input, select, button, [tabindex]) {
+  scroll-margin-block: 96px;
+}
+.ops-campaign-page .page-heading,
+.ops-campaign-page .panel {
+  margin: 0;
+}
+.ops-campaign-page .ops-campaign-layout {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: var(--section-gap);
+  min-width: 0;
+}
+.ops-campaign-page .ops-campaign-form {
+  gap: 20px;
+}
+.ops-campaign-form > .field,
+.ops-campaign-form > .ops-radio-list,
+.ops-campaign-form > .ops-form-footer {
+  margin: 0;
+  min-width: 0;
+}
+.ops-campaign-form > .field > :is(input, select) {
+  height: auto;
+  min-height: var(--control-height);
+  padding: 8px 12px;
+}
+.ops-campaign-page .ops-radio-list {
+  gap: 12px;
+  min-width: 0;
+}
+.ops-campaign-page .ops-radio-list legend {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+.ops-campaign-page .ops-radio-list label {
+  grid-template-columns: 16px minmax(0, 1fr);
+  gap: 12px;
+  padding: 16px;
+  min-height: 64px;
+  line-height: 1.5;
+}
+.ops-campaign-page .ops-radio-list label:hover {
+  border-color: color-mix(in srgb, var(--primary) 44%, var(--border));
+}
+.ops-campaign-page .ops-radio-list label:focus-within {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.ops-campaign-page .ops-radio-list input[type="radio"] {
+  appearance: auto;
+  display: block;
+  width: 16px;
+  min-width: 16px;
+  max-width: 16px;
+  height: 16px;
+  min-height: 16px;
+  max-height: 16px;
+  margin: 4px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  accent-color: var(--primary);
+}
+.ops-campaign-page .ops-radio-list .ops-audience-choice {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.ops-audience-choice strong {
+  font-size: 14px;
+}
+.ops-campaign-page .ops-radio-list .ops-audience-choice small {
+  grid-column: auto;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.ops-campaign-form .ops-form-footer {
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.ops-campaign-form .ops-form-footer > span {
+  flex: 1 1 180px;
+  line-height: 1.5;
+}
+.ops-campaign-form .ops-form-footer .btn {
+  flex: 0 0 auto;
+}
+.ops-campaign-form .ops-notice {
+  margin: 0;
+  flex-wrap: wrap;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.ops-campaign-form .ops-notice > span {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+.ops-campaign-preview {
+  container-name: campaign-audience;
+  container-type: inline-size;
+}
+.ops-campaign-preview-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--ink-2);
+  font-size: 12px;
+}
+.ops-campaign-preview-summary strong {
+  color: var(--ink);
+}
+.ops-campaign-page .ops-audience-list {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 480px;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+}
+.ops-campaign-page .ops-audience-row {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 8px 12px;
+  padding: 16px 0;
+  min-width: 0;
+}
+.ops-campaign-page .ops-audience-row:first-child {
+  padding-top: 0;
+}
+.ops-campaign-page .ops-audience-row:last-child {
+  border-bottom: 0;
+}
+.ops-campaign-page .ops-audience-row .avatar {
+  width: 40px;
+  height: 40px;
+}
+.ops-campaign-page .ops-audience-row > div {
+  gap: 4px;
+}
+.ops-campaign-page .ops-audience-row strong,
+.ops-campaign-page .ops-audience-row small {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+.ops-campaign-page .ops-audience-row strong {
+  font-size: 14px;
+}
+.ops-campaign-page .ops-audience-row .badge {
+  font-size: 12px;
+}
+.ops-campaign-page .badge {
+  justify-content: center;
+}
+.ops-campaign-preview-note {
+  margin-top: 16px !important;
+  color: var(--ink-2);
+  font-size: 12px;
+}
+.ops-campaign-page .ops-results-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  align-items: stretch;
+  gap: 16px;
+  min-width: 0;
+}
+.ops-campaign-page .ops-result-card {
+  container-name: campaign-result;
+  container-type: inline-size;
+  min-width: 0;
+  padding: 20px;
+  background: var(--bg);
+}
+.ops-campaign-page .ops-result-card h3 {
+  margin-top: 12px;
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.ops-campaign-page .ops-result-card p {
+  margin-top: 4px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.ops-campaign-page .ops-result-metrics {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 0 0;
+  padding-top: 16px;
+  text-align: right;
+}
+.ops-campaign-page .ops-result-metrics > div {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.ops-campaign-page .ops-result-metrics dt {
+  color: var(--ink-2);
+  font-size: 12px;
+}
+.ops-campaign-page .ops-result-metrics dd {
+  margin: 0;
+  min-width: 0;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.ops-campaign-page .ops-result-metrics .money {
+  white-space: normal;
+}
+.ops-campaign-page .ops-campaign-results-empty {
+  grid-column: 1 / -1;
+}
+@container campaign-audience (max-width: 380px) {
+  .ops-campaign-page .ops-audience-row {
+    grid-template-columns: 40px minmax(0, 1fr);
+  }
+  .ops-campaign-page .ops-audience-row > .badge {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
+@container campaign-result (min-width: 440px) {
+  .ops-campaign-page .ops-result-metrics {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1180px) {
+  .ops-campaign-page .ops-campaign-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .ops-campaign-page .ops-result-card {
+    padding: 16px;
+  }
+  .ops-campaign-form .ops-form-footer > span {
+    flex-basis: auto;
+  }
+  .ops-campaign-page .ops-radio-list .ops-audience-choice,
+  .ops-audience-choice strong {
+    font-size: 16px;
+  }
+}

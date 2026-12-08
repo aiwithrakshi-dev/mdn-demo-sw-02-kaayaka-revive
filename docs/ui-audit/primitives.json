@@ -1,0 +1,110 @@
+{
+  "module": "client/src/components/primitives.tsx",
+  "routes": [
+    "/",
+    "/login",
+    "/signup",
+    "/forgot-password",
+    "/reset-password/:token",
+    "/invite/:token",
+    "/q/:token",
+    "/unsubscribe/:token",
+    "/privacy",
+    "/terms",
+    "/app",
+    "/app/estimates",
+    "/app/estimates/:id",
+    "/app/inbox",
+    "/app/inbox/:id",
+    "/app/schedule",
+    "/app/analytics",
+    "/app/reports/recovered",
+    "/app/customers",
+    "/app/customers/:id",
+    "/app/calls",
+    "/app/calls/:id",
+    "/app/sequences",
+    "/app/sequences/:id",
+    "/app/campaigns",
+    "/app/imports",
+    "/app/activity",
+    "/app/onboarding",
+    "/app/settings",
+    "/app/settings/business",
+    "/app/settings/sending",
+    "/app/settings/attribution",
+    "/app/settings/connectors",
+    "/app/settings/team",
+    "/app/settings/account",
+    "/app/settings/data",
+    "/admin",
+    "/admin/organizations",
+    "/admin/organizations/:id",
+    "/admin/users",
+    "/admin/system"
+  ],
+  "findings": [
+    {
+      "severity": "high",
+      "location": "client/src/components/primitives.tsx:205-222; client/src/App.tsx:80; client/src/components/AppShell.tsx:109-110,408-414",
+      "issue": "Evidence: the only shared Loading view always renders a workspace-shaped title, description, four-card grid, and chart, and labels itself `Loading workspace`; App.tsx uses it as the Suspense fallback for every public, app, settings, onboarding, and admin route, while AppShell also uses it for auth/workspace fetches. Hypothesis/risk: public/auth/quote pages and Operations/admin screens will show an unrelated dashboard skeleton, with a visible layout jump and misleading loading announcement rather than a shape matching the eventual page.",
+      "fix": "Add explicit variants such as `page`, `table`, `detail`, `dialog`, and `public`, or use a neutral route-agnostic skeleton for the global Suspense fallback. Give each variant only the blocks its page will receive, keep the skeleton inside the same content wrapper/grid as the loaded view, and set an accurate accessible label (for example `Loading page` or a supplied `aria-label`)."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/components/primitives.tsx:164-176; client/src/components/AppShell.tsx:443-446,521-525,559-563",
+      "issue": "Evidence: every Modal with a description hard-codes the same `id=\"modal-description\"`; AppShell renders three such Modal instances in the same tree (command search, notifications, and help). Hypothesis/risk: when multiple descriptions are mounted, duplicate IDs can make assistive technology resolve the wrong description for the open dialog and violates unique-ID expectations.",
+      "fix": "Create a per-instance description ID with React `useId()` and pass that ID to `Dialog.Description` and `aria-describedby`. Prefer Radix's generated title/description linkage where possible, and only render the description node when supplied."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/components/primitives.tsx:36-45; client/src/index.css:247-257,1120-1125,2436-2439",
+      "issue": "Evidence: IconButton is 34x34px by default, pagination overrides it to 28x28px, and the mobile rule raises only `min-height` to 44px while leaving pagination width/min-width at 28px. Hypothesis/risk: modal close, topbar, pagination, and table actions are below a comfortable touch target; mobile pagination can become a visually narrow 28px-wide target beside a 44px-tall box.",
+      "fix": "Use a consistent hit area of at least 40x40px desktop and 44x44px mobile for every IconButton. Remove the 28px pagination override or wrap a smaller visual icon in a larger button; preserve compact visual density with padding rather than shrinking the interactive box."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/components/primitives.tsx:247-260; client/src/index.css:982-987",
+      "issue": "Evidence: SearchInput's clear control is a bare button with 4px padding and no explicit `type`; the component can therefore provide a roughly 22px hit area and defaults to submit when rendered inside a form. Hypothesis/risk: clearing a query may submit a surrounding form, and the small icon-only control is hard to activate on touch devices.",
+      "fix": "Set `type=\"button\"`, give the clear control a 32px desktop and 44px mobile hit area, and keep the 14px X visually centered. Retain its accessible name and add a visible focus ring through the existing focus-visible rules."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/components/primitives.tsx:224-236",
+      "issue": "Evidence: ErrorState composes EmptyState, whose root is a plain div without `role=\"alert\"` or `aria-live`; the retry Button also has no loading contract. AppShell and most Operations branches use this component for fetch failures. Hypothesis/risk: a newly rendered error may not be announced, and repeated retry clicks can start overlapping refetches while the UI gives no progress feedback.",
+      "fix": "Give ErrorState an alert/status region (or an `aria-live=\"polite\"` wrapper), accept a `loading` prop, and pass it to Button with `aria-busy`. Disable retry while the request is active and preserve a concise, specific error message when one is available."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/components/primitives.tsx:15-33; client/src/index.css:202-214",
+      "issue": "Evidence: Button disables itself during `loading` and shows a spinner, but does not expose `aria-busy` or a loading announcement; the original children remain unchanged. This is a text-plus-spinner state, not a spinner-only failure, but it has no programmatic state for assistive technology.",
+      "fix": "Set `aria-busy={loading}` and, when loading, expose a short status such as `Saving…` through an `aria-live`/screen-reader-only node while retaining the visible action label. Keep the visible icon and label aligned with the existing inline-flex centering."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/components/primitives.tsx:105-112; client/src/index.css:750-766; client/src/pages/operations.css:43-50",
+      "issue": "Evidence: PageHeader's root uses `align-items: center` while its title block can contain eyebrow, h1, and a multi-line description and its action block can contain one or more controls. The shared desktop rule remains centered until the 1020px breakpoint; Operations only changes some mobile alignment. Hypothesis/risk: on desktop, header actions sit halfway down a tall text block instead of sharing the first-line/page-header grid, producing an awkward top-edge mismatch across Dashboard, Estimates, Analytics, Reports, and Operations.",
+      "fix": "Default `.page-heading` to `align-items: flex-start`, align `.heading-actions` to the top, and add a small top offset only if the visual system needs it. Preserve wrapping at narrower widths and keep the title/description left edge unchanged."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/components/primitives.tsx:129-140; client/src/index.css:774-789,2059-2060; client/src/pages/operations.css:1259-1262",
+      "issue": "Evidence: Panel headings are a non-wrapping horizontal flex row in shared CSS; only Operations at max-width 680px switches them to a column. Core pages still use the shared row on mobile, while panel titles/subtitles and action/toolbars vary in length. Hypothesis/risk: long headings or search/action controls can compress the title block or overflow at 360–768px, especially in Estimates, Inbox, Analytics, and report panels.",
+      "fix": "Add `flex-wrap: wrap` with `min-width: 0` to the title block and let the action area take a full row at the mobile breakpoint, or apply the same column treatment used by Operations to all shared Panel headings. Keep action controls centered internally rather than changing the panel's left content grid."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/components/primitives.tsx:305-317,256-259; client/src/index.css:264-276,982-987",
+      "issue": "Evidence: TextLink and SearchInput's clear control render native `<button>` elements without an explicit `type=\"button\"`; TextLink is styled as a compact 3px-vertical-padding control and the clear button is 4px padded. Hypothesis/risk: when these primitives are reused inside forms, they can submit unexpectedly, and their compact text/icon hit areas are below the module's mobile 44px target convention.",
+      "fix": "Set `type=\"button\"` on both controls. Give TextLink a mobile-safe minimum hit height (while retaining its compact visual styling) and give clear-search a fixed hit box; use `align-items: center`/`justify-content: center` so icon and label baselines remain stable."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/components/primitives.tsx:205-222; client/src/index.css:742-749,1158-1160; client/src/pages/operations.css:1-7",
+      "issue": "Evidence: `.page-content` already supplies the shell's 30/32px desktop or 24/18px mobile inset, `.ops-page` adds its own centered 1120px max-width and padding, and Loading adds another 20px of padding. Loaded Operations content therefore uses the `.ops-page` grid while its loading state is inset one extra layer; app-shell loading is also inset relative to loaded page content. Hypothesis/risk: skeleton blocks do not align to the same left grid as the page heading/panels they replace.",
+      "fix": "Make Loading layout-neutral by removing its own page-level padding, or expose an `inset`/`className` variant so the caller supplies exactly one shell/operations inset. Ensure the skeleton's max-width and left edge match the eventual `.page-content` or `.ops-page` content before adding route-specific skeleton blocks."
+    }
+  ],
+  "report_path": "/home/ubuntu/kaayaka/docs/ui-audit/primitives.json",
+  "summary": "Read-only static audit of client/src/components/primitives.tsx and its shared CSS/route consumers. The module is shared rather than route-owned; coverage includes public/auth/quote/legal, core app views, all Operations sections, all seven settings tabs, onboarding, and admin overview/organisations/organisation detail/users/system branches. Highest-priority work is route-appropriate and grid-aligned loading, unique modal description IDs, and consistent touch targets. Reduced-motion handling is present in the reviewed CSS, buttons center icon/label content via inline-flex, and numeric alignment in consuming tables should be preserved. This is targeted improvement guidance, not a production acceptance claim."
+}

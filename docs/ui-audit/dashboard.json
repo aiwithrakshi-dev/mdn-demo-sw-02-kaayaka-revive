@@ -1,0 +1,90 @@
+{
+  "module": "client/src/pages/Dashboard.tsx",
+  "routes": [
+    "/app",
+    "/app/analytics",
+    "/app/reports/recovered"
+  ],
+  "findings": [
+    {
+      "severity": "high",
+      "location": "client/src/pages/Dashboard.tsx:177-183, 661-666, 973-977; client/src/lib/api.ts:267-274",
+      "issue": "Evidence: all three routed views read useWorkspace() but only branch on missing data and render the generic Loading view. The React Query hook can reject after its retry, yet none of these views consumes error/isError or exposes ErrorState/retry. A workspace failure therefore presents as an indefinite loading screen with no recovery path.",
+      "fix": "Destructure isLoading, isError, error, and refetch from useWorkspace in each view; return a view-specific ErrorState with a retry button wired to refetch (and preserve the existing loading skeleton only for isLoading). Keep the error copy near the affected page heading rather than silently replacing content."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/pages/Dashboard.tsx:257-273; client/src/index.css:2017-2019",
+      "issue": "Evidence: the Dashboard's only primary creation action is the New estimate Button, while the mobile media query explicitly hides .dashboard-title-row .heading-actions > .btn-primary. At widths up to 768px there is no alternate New estimate action in this module, so a core workflow disappears on touch layouts.",
+      "fix": "Keep New estimate visible on mobile by stacking the heading actions below the greeting and giving the button a full-width or at least 44px-tall touch target; alternatively add an equivalent labeled action in the mobile action area. Do not rely on a hidden desktop-only CTA."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Dashboard.tsx:181-205, 279-309",
+      "issue": "Evidence: the period selector offers This month and Last 90 days, but weeklyRevenue is called with period === \"quarter\" ? 12 : 12, so the chart receives identical data for both choices. The recovered KPI changes to a 90-day calculation, while the chart remains a fixed 12-week series; this creates a visible filter/content mismatch.",
+      "fix": "Derive a single period window and pass its corresponding week count/cutoff to the chart (for example 4–5 weeks for month and 13 weeks for 90 days), or relabel the chart as fixed 12-week history. Ensure the panel subtitle and table rows use the same selected range."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Dashboard.tsx:191-193, 310-313",
+      "issue": "Evidence: difference is always calculated from current month versus previous month, but the growth tag is rendered for both selected periods. When Last 90 days is selected, a month-over-month percentage is visually attached to a 90-day recovered amount without a label explaining the different comparison window.",
+      "fix": "Compute the comparison using the selected period (90 days versus the preceding 90 days for the quarter option), or hide the growth tag unless its comparison window matches the KPI label; add an accessible tooltip/label describing the comparison."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/primitives.tsx:205-221; client/src/pages/Dashboard.tsx:183, 666, 977; client/src/App.tsx:80",
+      "issue": "Evidence: Dashboard, Analytics, RecoveredReport, and the route-level Suspense fallback all use one generic skeleton consisting of a title, description, four cards, and one chart. RecoveredReport is table/report-shaped and Analytics has funnel/channel/table sections, so the loading geometry does not match the destination and can cause substantial layout shift. This is a skeleton-shape mismatch, not an absence of shimmer; the existing shimmer and reduced-motion rule are otherwise present.",
+      "fix": "Add small view-specific skeleton components or a Loading variant: dashboard skeleton for KPI/chart/action/pipeline/table, analytics skeleton for KPI/chart/funnel/channel/table, and report skeleton for summary/table. Keep shared shimmer tokens and aria-busy semantics, and use the nearest page grid/insets so the loaded layout does not jump."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Dashboard.tsx:390-397, 858-866; client/src/index.css:247-263",
+      "issue": "Evidence: the Dashboard chart/table toggle keeps title=\"Show as table\" even after the table is active, while Analytics uses an icon-only toggle with an aria-label but no title. Pointer users can receive stale or missing hover guidance, and the icon alone does not communicate the action as clearly as the surrounding labeled controls.",
+      "fix": "Use the same dynamic action string for aria-label and title (Show as table / Show chart; Show channels as table / Show channel chart). Consider a responsive ghost Button with the label visible at tablet/desktop while retaining the 44px icon target on mobile."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Dashboard.tsx:428-430, 826-828; client/src/index.css:1496-1500, 1868-1869, 2062-2064",
+      "issue": "Evidence: Dashboard uses the responsive .chart-container class, but Analytics bypasses it with an inline height: 290 and different padding. The responsive media rules only resize .chart-container, so Analytics keeps the desktop-height chart on small screens and has a different left inset from the Dashboard chart.",
+      "fix": "Replace the Analytics inline style with a shared chart-container/analytics-chart class and define one tokenized height/inset system with mobile overrides. Keep enough width for the Y-axis labels while aligning the plot and panel content edge."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Dashboard.tsx:156-163; client/src/index.css:1485-1489",
+      "issue": "Evidence: the previous-period Recharts bars use a hard-coded #DBDFEE fill, while only the CSS legend swatch has a dark override. In dark mode the bar color is not sourced from the semantic palette and can read as an overly bright/light accent against the dark chart surface.",
+      "fix": "Define a semantic chart-previous token with light/dark values (or pass var(--surface-2) through a theme-aware chart color) and use it for both the Recharts bar and legend swatch. Verify the muted series remains distinguishable without competing with the primary recovered bars."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Dashboard.tsx:341-356; client/src/index.css:1389-1397, 2020-2051, 2418-2425",
+      "issue": "Evidence: Replies waiting places a 12px Needs attention Badge inside the same flex row as a 27px KPI number, with align-items:center; at mobile the KPI row can wrap while cards remain two-up and have 13–16px inner padding. The badge can look vertically centered against the large number rather than attached as a status label, and the two-column 360px layout leaves little room for long labels/footers.",
+      "fix": "Separate the numeric value from its status badge (baseline-align on wide screens and place the badge on a second row below a breakpoint). Re-evaluate the two-column stat-grid at <=480px; use a one-column or intentionally compact KPI layout when label/footer wrapping becomes denser than the value hierarchy."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Dashboard.tsx:708-740, 987-1020; client/src/index.css:1987-2000",
+      "issue": "Evidence / hypothesis: Analytics has a period select plus Export report, and RecoveredReport has a month input plus Print and Export CSV. On mobile .page-heading and .heading-actions only enable wrapping; they do not make the action group full-width or assign controls equal width. Depending on label widths and the browser's intrinsic sizing, controls can form an awkward partial row rather than a clear left-aligned stacked header.",
+      "fix": "At <=768px set .page-heading > .heading-actions to width:100%, align-items:stretch, and let selects/buttons flex:1 or stack in a deliberate order. Keep the heading text on the common left grid and avoid centering the controls merely to fill space."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Dashboard.tsx:373-439, 440-514, 516-557; client/src/index.css:1512-1538, 1597-1604",
+      "issue": "Evidence: the same Dashboard row uses panel-heading padding of 20px, chart content with a 2px left inset plus a 22px chart footer margin, action-list padding of 20px, and pipeline-stages padding of 22px. These 2px/4px shifts make panel sections miss a shared internal left grid even though the outer page grid is aligned.",
+      "fix": "Introduce one panel content-inset token (for example 20px, with a documented chart-axis exception) and apply it consistently to headings, action lists, pipeline stages, chart footer, and table cells. Preserve the chart's Y-axis clearance through a nested plot wrapper rather than shifting only one section."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Dashboard.tsx:646-655; client/src/index.css:2131-2138",
+      "issue": "Evidence: the Dashboard insight includes the only Explore sequences TextLink, but the mobile media query hides .dashboard-insight > .text-link with no replacement. The explanatory insight remains visible while its next-step action is removed on small screens.",
+      "fix": "Keep the action as a second line or full-width labeled link below the insight text on mobile, with a 44px-equivalent hit area. If space is critical, replace it with a visible button rather than removing the navigation path."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Dashboard.tsx:232-657; client/src/index.css:1333-1751; package.json:33,79",
+      "issue": "Evidence / conditional polish gap: the module has no GSAP import or view-entry/stagger animation; revenue bars explicitly disable Recharts animation and the remaining motion is global CSS transition/shimmer. If the requested tasteful 21st.dev-style polish is an acceptance criterion, the module does not yet provide a restrained entrance/interaction layer. This is not a recommendation for decorative motion, because DESIGN.md calls for restrained motion.",
+      "fix": "If motion polish is required, add one restrained, reduced-motion-safe GSAP context for KPI/panel reveal or action-row insertion (roughly 150–220ms, no perpetual effects), and keep the existing prefers-reduced-motion override. Otherwise document CSS-only motion as intentional and focus polish on hover/focus states and spacing consistency."
+    }
+  ],
+  "report_path": "/home/ubuntu/kaayaka/docs/ui-audit/dashboard.json",
+  "summary": "Read-only audit of exactly one source module. Dashboard.tsx exports and routes Dashboard at /app, Analytics at /app/analytics, and RecoveredReport at /app/reports/recovered; it contains no Operations/settings/admin branches, which remain outside this module. Highest-priority issues are the missing rejected-query error/retry state and the hidden New estimate CTA on mobile. Medium findings cover filter/comparison mismatches, generic route-inappropriate skeletons, stale icon-toggle guidance, chart dark-theme and responsive inconsistencies, KPI/mobile density, header stacking, inner panel grid drift, a hidden mobile follow-up CTA, and a conditional GSAP polish gap. Shared CSS already evidences shimmer loading, semantic light/dark tokens, right-aligned numeric table cells, mobile 44px controls, and reduced-motion handling. This report is targeted improvement guidance and does not claim production acceptance."
+}

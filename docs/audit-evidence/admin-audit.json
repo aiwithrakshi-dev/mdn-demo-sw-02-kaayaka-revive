@@ -1,0 +1,405 @@
+{
+  "generatedAt": "2026-12-03T12:31:50.760Z",
+  "results": [
+    {
+      "route": "/admin",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_aaaadacca37a497fb021d9a6e9ad6ac0",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_aaaadacca37a497fb021d9a6e9ad6ac0",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_aaaadacca37a497fb021d9a6e9ad6ac0",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_aaaadacca37a497fb021d9a6e9ad6ac0",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_aaaadacca37a497fb021d9a6e9ad6ac0",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_aaaadacca37a497fb021d9a6e9ad6ac0",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_aaaadacca37a497fb021d9a6e9ad6ac0",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_aaaadacca37a497fb021d9a6e9ad6ac0",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_aaaadacca37a497fb021d9a6e9ad6ac0",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_aaaadacca37a497fb021d9a6e9ad6ac0",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    }
+  ]
+}

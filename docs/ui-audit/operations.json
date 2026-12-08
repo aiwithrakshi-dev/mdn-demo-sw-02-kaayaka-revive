@@ -1,0 +1,105 @@
+{
+  "module": "client/src/pages/Operations.tsx",
+  "routes": [
+    "/app/customers",
+    "/app/customers/:id",
+    "/app/calls",
+    "/app/calls/:id",
+    "/app/sequences",
+    "/app/sequences/:id",
+    "/app/campaigns",
+    "/app/imports",
+    "/app/activity",
+    "/app/onboarding",
+    "/app/settings/:section (business, sending, attribution, connectors, team, account, data; unknown values render business)",
+    "/admin",
+    "/admin/organizations",
+    "/admin/organizations/:id",
+    "/admin/users",
+    "/admin/system",
+    "/admin/* unknown paths (redirected to /admin by the module)",
+    "Operations fallback for an unknown section (renders Operational view not found)"
+  ],
+  "findings": [
+    {
+      "severity": "high",
+      "location": "client/src/pages/Operations.tsx:1991-1994, 2846-2848, 3136-3139, 3236-3237; client/src/pages/operations.css:93-105; client/src/index.css:1042-1070",
+      "issue": "Evidence: numeric table cells for import totals, organisation members/estimates, user organisation counts, and job-run items inherit the global left-aligned table rule; Operations adds tabular numerals only to money values. This conflicts with the stated numeric-right-alignment requirement and makes scan/comparison columns visually ragged.",
+      "fix": "Add an explicit numeric-cell class or data attribute to numeric headers/cells and set text-align:right with font-variant-numeric:tabular-nums; keep labels/status/date columns left aligned. Apply the same rule to campaign/result metric values without changing money formatting."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/pages/Operations.tsx:326-327, 572-573, 738-739, 967-968, 1116-1118, 1410-1411, 1583-1584, 2085-2086, 2203-2204, 2963-2965, 3315-3316; client/src/components/primitives.tsx:205-221",
+      "issue": "Evidence: every data view returns the same generic Loading component, whose fixed shape is a title, description, four KPI cards, and a chart. That skeleton does not match customer/call detail panels, sequence editor steps, import stages, activity feed, settings forms, onboarding, or admin tables, and it disappears without preserving the destination layout. This is skeleton misuse rather than a route-aware loading affordance.",
+      "fix": "Create small route-shape skeletons (table/list, detail two-column, form/settings, sequence timeline, import table, and admin table) and use them at each view boundary. Preserve aria-busy/role=status, keep the skeleton within the same max-width/grid as the eventual content, and disable shimmer under reduced motion."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/pages/operations.css:1314-1320; client/src/pages/Operations.tsx:3030-3050 and 3177-3199",
+      "issue": "Evidence: at max-width 680px, every .ops-detail-list row changes to a vertical stack and .ops-detail-list strong changes from text-align:right to text-align:left. This affects numeric admin organisation counts, health values, and account/detail metadata, removing the requested right alignment on mobile rather than only adapting long text.",
+      "fix": "Add row modifiers such as .ops-detail-list .numeric-row that retain a two-column label/value layout and right-align the value at mobile widths. Stack only long free-text rows; keep dates, counts, latency, and money aligned to the trailing edge."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Operations.tsx:1135-1145, 1154-1157; 1671-1688 and 2047-2070; 2504-2518 and 2588-2598",
+      "issue": "Evidence: sequence creation/toggle, connector connect/sync/disconnect, and teammate invitation actions have no local busy state; their buttons are not passed loading or disabled while the async action runs. Campaigns, imports, customer add, calls, and settings do show pending states, so the interaction model is inconsistent and repeated taps can issue duplicate requests. Hypothesis: the shared action toast may report completion, but it does not replace immediate per-control progress or duplicate-submit prevention.",
+      "fix": "Track a pending key per sequence/connector/invite operation, pass loading and disabled to the initiating Button, and expose a short aria-live status. Preserve the existing toast as completion feedback."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Operations.tsx:1594-1602 and 1875-1880",
+      "issue": "Evidence: validPreview requires customer name, a valid Indian phone number, and a positive numeric amount, but the review table marks a row Ready when only customerName and phone are present. A row with a missing, non-numeric, or zero amount can therefore be shown as ready while counted in the error total.",
+      "fix": "Use validPreview(row) for the Ready/Needs review badge and add a compact reason list for invalid rows (name, phone, amount). Keep the text label alongside tone so validation is not color-only."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Operations.tsx:1603-1642",
+      "issue": "Evidence: Papa.parse runs asynchronously for up to 10,000 rows, but there is no parsing state, progress/skeleton, disabled dropzone, or aria-busy indication; result.errors is also not surfaced when parsing completes. The user can click the dropzone again or interpret a delayed screen as idle.",
+      "fix": "Add parsing state around Papa.parse, disable the dropzone/input while active, show a small file-processing skeleton/status with aria-live, and surface result.errors before advancing to mapping. Clear the state in both complete and error callbacks."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/operations.css:110-120, 429-438, 504-512, 964-976, 906-910; client/src/index.css:2435-2439",
+      "issue": "Evidence: several plain Operations controls remain below the project touch-target guidance: the back link has zero padding, the sequence switch is 38x22px, language tabs are min-height 32px, settings-nav buttons are min-height 38px, and connector action buttons are min-height 30px. The global 44px mobile override only applies to .btn/.icon-btn, so these selectors do not receive it.",
+      "fix": "Give plain interactive controls a 44px minimum hit area on mobile (or a 40px minimum where the visual control is wrapped by a larger button), while preserving compact inner visuals. Add padding to BackLink and connector actions; keep switch geometry via an inner track/thumb rather than shrinking the clickable element."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/operations.css:455-474 and 1242-1334",
+      "issue": "Evidence: the sequence stats grid remains three equal columns at the narrow breakpoint, while recovered money uses the global nowrap .money rule and the card keeps 19px padding. On 320-360px viewports, long Indian-formatted amounts and labels have little usable width and can overflow or force awkward compression. The step header also keeps a no-wrap flex row with a fixed 118px delay field at lines 559-574.",
+      "fix": "At the narrow breakpoint change sequence stats to a two-column or stacked layout with minmax(0,1fr), allow non-money labels to wrap, and let the step header wrap with the delay field moving below or to a full-width row. Preserve money nowrap only when its container has sufficient width."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/operations.css:37-45, 207-210, 392-400, 329-335, 553-558, 629-634",
+      "issue": "Evidence: structural spacing mixes 18px panel/detail gaps, 20px stat margin, 22px page-heading margin, 19px sequence-card padding, 17px call-summary padding, 15px step-card padding, and 20px form-footer margin. These values are individually close but drift from the documented 4px spacing grid and make adjacent Operations surfaces feel subtly mismatched.",
+      "fix": "Normalize structural gaps/padding to shared 4px-derived values (for example 16/20/24) and reserve odd values for type line-height or deliberate 1px-border offsets. Define a small Operations spacing token set so panels, cards, timelines, and form footers use the same rhythm."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/operations.css:1-6; client/src/index.css:742-747",
+      "issue": "Evidence: the shell page-content is a centered max-width 1660px region, and every Operations route adds another centered max-width 1120px wrapper with margin:0 auto. This keeps Operations internally consistent but disconnects the page header/panels from the shell's common left grid and creates large, route-independent side whitespace; it is contrary to the requested left-grid alignment rather than indiscriminate centering.",
+      "fix": "Keep the intentional 1120px reading width but anchor it to the shell content start (for example margin-inline:0 inside page-content, or a shared grid-start variable). Use a separate optional wide modifier only for views that genuinely need more width, instead of centering every Operations branch."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Operations.tsx:2207-2216, 1123-1133, 1135-1145, 1671-1688, 2221-2231, 2504-2518, 2655-2668, 3328-3347",
+      "issue": "Evidence: many async catches contain only a comment such as /* handled */ and do not set an inline error or retain a failed state in the originating panel/modal. useActions may emit a toast, but the module provides no local recovery context for settings, sequence, connector, team, account, or onboarding failures; this is a hypothesis about visibility depending on toast behavior, not a claim that the API error is swallowed.",
+      "fix": "Add scoped error state/InlineNotice near the affected form or action group, clear it before retry, and keep the dialog/panel open on failure. Retain the shared toast for global confirmation, but make retry and the failed target obvious without relying on transient notification timing."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/operations.css:1246-1275; client/src/components/primitives.tsx:105-112; client/src/pages/Operations.tsx:1692-1714 and 2265-2273",
+      "issue": "Evidence: at max-width 680px, PageHeader actions remain intrinsic-width (the Operations override explicitly keeps .heading-actions width:auto) while long action labels such as Download sample CSV sit beside long titles and descriptions. The parent wraps, but actions are not consistently full-width or aligned to a single mobile edge, producing route-dependent header wrapping.",
+      "fix": "At the mobile breakpoint make .ops-page .heading-actions width:100% and align its children to the start or end consistently; allow primary actions to fill available width only when needed. Add a compact action modifier for badges so status-only headers do not inherit CTA sizing."
+    },
+    {
+      "severity": "low",
+      "location": "client/src/pages/Operations.tsx:1-68 and client/src/pages/operations.css:53-63, 145-177, 392-404; no GSAP usage found in the target module",
+      "issue": "Evidence: the module uses CSS transitions for button press, row arrows, and sequence-card hover, but has no route-entry/section-reveal motion and no GSAP integration. This leaves the requested tasteful 21st.dev-style polish under-realized; the existing reduced-motion CSS is a good foundation and decorative animation should not be added indiscriminately.",
+      "fix": "If motion polish is desired, add one restrained page/section entrance or stagger for cards/timeline items using GSAP or an equivalent, scoped to Operations and gated by prefers-reduced-motion. Keep duration around 150–180ms, avoid animating layout-heavy tables, and preserve immediate content availability."
+    }
+  ],
+  "report_path": "/home/ubuntu/kaayaka/docs/ui-audit/operations.json",
+  "summary": "Source-only audit of Operations.tsx and its operations.css, shared index.css, DESIGN.md, App.tsx, and the shared primitives used by the module. Covered customers/calls/sequences (list and detail), campaigns, imports, activity, onboarding, all seven settings branches, and admin overview/organisations/organisation detail/users/system branches. Highest-priority fixes are route-appropriate skeletons, explicit right alignment for numeric data (including mobile detail rows), and consistent pending/error feedback for every async action. The module already has semantic light/dark tokens and reduced-motion rules; the report identifies targeted gaps rather than proposing a feature rewrite. No browser/MCP validation was performed, and this report does not claim production acceptance."
+}

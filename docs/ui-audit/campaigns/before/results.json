@@ -1,0 +1,403 @@
+{
+  "generatedAt": "2026-12-03T14:13:48.717Z",
+  "phase": "before",
+  "sourceCheckpoint": "0b3ecb7c2aa4faeb8bd875b256da5462296caeb8",
+  "fixtureBoundary": "Same saved fictional workspace snapshot in isolated browser contexts; API mutations intercepted or blocked, no campaign launched or database reset.",
+  "views": 12,
+  "failed": 12,
+  "results": [
+    {
+      "dataset": "seeded",
+      "width": 360,
+      "theme": "light",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "seeded-360-light.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 768,
+      "theme": "light",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "seeded-768-light.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 360,
+      "theme": "dark",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "seeded-360-dark.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 1280,
+      "theme": "light",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "14 clipped name/area/metric elements"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "seeded-1280-light.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 768,
+      "theme": "dark",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "seeded-768-dark.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 1280,
+      "theme": "dark",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "14 clipped name/area/metric elements"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "seeded-1280-dark.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 360,
+      "theme": "light",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "20 clipped name/area/metric elements"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "worst-360-light.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 360,
+      "theme": "dark",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "20 clipped name/area/metric elements"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "worst-360-dark.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 768,
+      "theme": "light",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "20 clipped name/area/metric elements"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "worst-768-light.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 768,
+      "theme": "dark",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "20 clipped name/area/metric elements"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "worst-768-dark.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 1280,
+      "theme": "light",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "20 clipped name/area/metric elements"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "worst-1280-light.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 1280,
+      "theme": "dark",
+      "errors": [],
+      "faults": [
+        "Missing panel inset: Audience preview (0px)",
+        "Missing panel inset: Campaign results (0px)",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "Oversized radio: 18×39",
+        "20 clipped name/area/metric elements"
+      ],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 0,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 0,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "screenshot": "worst-1280-dark.png"
+    }
+  ],
+  "interactions": []
+}

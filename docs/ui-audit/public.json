@@ -1,0 +1,99 @@
+{
+  "module": "client/src/pages/Public.tsx",
+  "routes": [
+    "/ — Landing",
+    "/login — Login",
+    "/signup — Signup",
+    "/forgot-password — ForgotPassword",
+    "/reset-password/:token — ResetPassword",
+    "/invite/:token — Invite",
+    "/q/:token — PublicEstimate",
+    "/unsubscribe/:token — Unsubscribe",
+    "/privacy — Legal (privacy)",
+    "/terms — Legal (currently also defaults to privacy)",
+    "/404 — NotFound",
+    "* — NotFound"
+  ],
+  "findings": [
+    {
+      "severity": "high",
+      "location": "client/src/App.tsx:90-91; client/src/pages/Public.tsx:1857-1858",
+      "issue": "Evidence: both /privacy and /terms mount <Legal /> without a kind prop, while Legal defaults kind to \"privacy\". The /terms route therefore renders the privacy heading and privacy body instead of terms content.",
+      "fix": "Mount <Legal kind=\"terms\" /> for /terms and <Legal kind=\"privacy\" /> for /privacy, or derive the kind from useLocation with an explicit fallback. Add a route-level test that checks both headings and section text."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/pages/Public.tsx:1770-1777, 1849-1853; client/src/pages/public.css:168-178, 929-952, 1634-1670",
+      "issue": "Evidence: LegalPage reuses public-header and public-footer inside .legal-page, but the main header/footer layout rules are scoped to .public-site .public-header/.public-footer. The only legal header override is max-width, and legal-footer only sets flex properties; the legal chrome consequently misses the shared padding, centering, min-height, border, and grid spacing intended for the landing footer/header.",
+      "fix": "Include .legal-page .public-header and .legal-page .public-footer in the shared public chrome selectors, or give LegalPage dedicated classes with equivalent display, padding, max-width, border, and responsive rules. Verify desktop and 360px layouts after the selector change."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Public.tsx:1329-1356; client/src/pages/public.css:1265-1271, 1308-1312",
+      "issue": "Evidence: the quote header uses a 980px container while the quote body uses a 760px container, both with independent auto-centering. At desktop widths their left content edges are visibly offset, so the page header does not share the quote reading grid.",
+      "fix": "Use one shared quote container width/padding for the header and main, or align both to a common outer max-width with a nested 760px reading column. Keep the quote body readable while anchoring brand and controls to the same left grid."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Public.tsx:292-307; client/src/pages/public.css:959-978",
+      "issue": "Evidence: AuthShell places the logo in an auth-top max-width of 1160px, but the form/proof layout uses a separate 1060px max-width and centered grid. The logo's left edge therefore does not align with the auth card at wide widths, creating a page-header/body grid break across login, signup, recovery, reset, and invite.",
+      "fix": "Share one auth container token/max-width between .auth-top and .auth-layout, or set the top row's inner width to the same grid width as the card layout. Preserve the two-column desktop composition and single-column breakpoint."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Public.tsx:1304-1325, 1651-1652; client/src/App.tsx:80; client/src/components/primitives.tsx:205-221",
+      "issue": "Evidence: PublicEstimate, Unsubscribe, and the global lazy-route fallback all render the generic Loading primitive whose aria-label is \"Loading workspace\" and whose skeleton is a four-card dashboard plus chart. This is a workspace-shaped skeleton inside quote/simple public pages and is not a content-shaped loading effect for the route; Unsubscribe nests that dashboard skeleton inside its simple-card.",
+      "fix": "Create small route-scoped public skeletons: quote header/meta/item rows/actions for /q/:token, and a compact logo/card message for unsubscribe. Give each loading state a route-accurate accessible label such as \"Loading estimate\" or \"Checking unsubscribe link\"; retain shimmer and reduced-motion behavior."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Public.tsx:1310-1323",
+      "issue": "Evidence: query.isError and a genuinely missing quote/org are collapsed into the same expired/unavailable EmptyState, with no retry control and no distinction between a transient network failure and an invalid/expired public link.",
+      "fix": "Branch network/query failure separately from a successful empty response. Offer a retry button for query.isError and keep the expired-link explanation for confirmed missing data; preserve the existing safe home-link fallback."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Public.tsx:1283-1302, 1471-1527",
+      "issue": "Evidence: act() has no pending state. The three quote actions and booking button remain enabled while a POST and subsequent refetch are in flight, so repeated taps can submit duplicate accept/change/question/booking requests and provide no action-specific loading feedback.",
+      "fix": "Track the active action/slot in state, disable all conflicting controls during the request, and pass loading text/spinner semantics to the active Button or QuoteAction. Re-enable only after POST plus refetch completes, including on error."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Public.tsx:895-903",
+      "issue": "Evidence: the landing-page live-demo control is a raw button that changes its label to \"Opening demo…\" but renders no spinner, aria-busy state, or skeleton. This is text-only loading while the other auth actions use Button's visible loading treatment.",
+      "fix": "Use the shared Button loading prop or add an inline Loader2 with aria-busy and a stable accessible label. Keep the disabled state and reserve enough inline space to avoid label/icon layout shift."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Public.tsx:1204-1212, 1471-1487; client/src/pages/public.css:443-456, 1883-1889",
+      "issue": "Evidence: QuoteAction uses centered icon/label alignment on desktop, but the mobile rule changes .quote-action to justify-content:flex-start. The preview action buttons are raw buttons without display:flex or align-items:center, so their icon/text baseline is browser-inline alignment rather than the centered control convention requested for this module.",
+      "fix": "Keep quote actions centered at all breakpoints unless a documented full-width list pattern is intended, and set preview action buttons to inline-flex with align-items:center, justify-content:center, gap, and a minimum height. Do not change the existing right alignment of quote quantities and amounts."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Public.tsx:145-152, 209-215, 398-417, 1348-1354; client/src/pages/public.css:202-208, 1059-1068, 1122-1131, 1278-1287, 1861-1865",
+      "issue": "Evidence: several public controls are below the shared mobile touch target: password toggle is 34x33px, public menu is approximately 36px from 8px padding around a 20px icon, demo chips have 34px minimum height, language control is 36px, and mobile quote-print is approximately 32px after the font-size/padding rule. Audience tabs are only 40px. These controls are also not consistently centered within a 44px hit area.",
+      "fix": "Give interactive public controls a minimum 44px block/inline size on mobile (including the password toggle, menu, language, print, chips, and tabs), center icon/label content with flex, and use padding/transparent hit-area expansion where the visual affordance should remain compact."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Public.tsx:209-215",
+      "issue": "Evidence: the mobile navigation button always exposes aria-label=\"Open navigation\" even when open, and it has no aria-expanded or aria-controls relationship. The icon changes from Menu to X, but the accessible state/name does not.",
+      "fix": "Set aria-expanded={open}, add an id to the controlled nav and aria-controls, and switch the label to \"Close navigation\" when open. Combine this with the 44px mobile hit-area fix."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/public.css:1937-1945; DESIGN.md:79-83",
+      "issue": "Evidence: the public reduced-motion selector covers .public-site, .auth-page, .quote-page, and .simple-public-page but omits .legal-page. Legal buttons/links can still inherit global transitions, so the documented reduced-motion behavior is not applied consistently across every Public.tsx route.",
+      "fix": "Add .legal-page * to the reduced-motion selector and include any legal-specific animation/transition selectors. Keep duration effectively zero and disable smooth scrolling for reduced-motion users."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Public.tsx:1-44; client/src/pages/public.css:104-107, 918-923",
+      "issue": "Evidence: no GSAP import, timeline, or route-level entrance choreography is present in Public.tsx; public.css only provides short hover/focus/control transitions and FAQ chevron rotation. This leaves the requested tasteful 21st.dev-style polish largely unimplemented, although reduced-motion CSS coverage exists for most public surfaces.",
+      "fix": "Add one restrained, route-scoped entrance/reveal treatment for the landing hero/preview and a subtle FAQ/panel state transition using GSAP or an equivalent small timeline, gated by prefers-reduced-motion and avoiding decorative motion on auth, quote, legal, and error states."
+    }
+  ],
+  "report_path": "/home/ubuntu/kaayaka/docs/ui-audit/public.json",
+  "summary": "Read-only audit of client/src/pages/Public.tsx, public.css, shared index.css tokens, DESIGN.md, App.tsx, and the shared primitives. Routes handled by this module: landing, auth/recovery/invite, public estimate, unsubscribe, legal, and not-found; no Operations settings/admin branches are owned by this module. Highest-priority evidence is the /terms route rendering privacy content and LegalPage losing the shared public header/footer styling because the CSS is scoped to .public-site. Medium-priority issues cover independent container grids, generic workspace skeletons on public routes, missing quote retry/action pending states, sub-44px controls, inconsistent icon/label centering, stale mobile-nav semantics, incomplete legal reduced-motion coverage, and the absence of the requested restrained GSAP-style polish. Numeric quote quantity and amount columns are already right-aligned and should remain so. Findings are source-based; no browser/MCP or production-acceptance claim was made."
+}

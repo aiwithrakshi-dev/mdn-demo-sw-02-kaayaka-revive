@@ -1,0 +1,3921 @@
+{
+  "generatedAt": "2026-12-03T11:56:47.032Z",
+  "origin": "http://localhost:3000",
+  "mode": "four-width",
+  "excluded": [
+    "/",
+    "/login",
+    "/signup",
+    "/forgot-password",
+    "/reset-password/:token",
+    "/invite/:token",
+    "/unsubscribe/:token",
+    "/privacy",
+    "/terms",
+    "/admin",
+    "/admin/organizations",
+    "/admin/organizations/:id",
+    "/admin/users",
+    "/admin/system"
+  ],
+  "results": [
+    {
+      "route": "/q/[redacted]",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Loading the stylesheet 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"style-src 'self' 'unsafe-inline'\". Note that 'style-src-elem' was not explicitly set, so 'style-src' is used as a fallback. The action has been blocked.",
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Loading the stylesheet 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"style-src 'self' 'unsafe-inline'\". Note that 'style-src-elem' was not explicitly set, so 'style-src' is used as a fallback. The action has been blocked.",
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/customers",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/imports",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/activity",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/activity",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/activity",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "light",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "light",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Loading the stylesheet 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"style-src 'self' 'unsafe-inline'\". Note that 'style-src-elem' was not explicitly set, so 'style-src' is used as a fallback. The action has been blocked.",
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Loading the stylesheet 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"style-src 'self' 'unsafe-inline'\". Note that 'style-src-elem' was not explicitly set, so 'style-src' is used as a fallback. The action has been blocked.",
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/calls",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/calls",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/customers",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/customers",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/imports",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/imports",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/activity",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/activity",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/activity",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/activity",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "light",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "light",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".banner-secondary"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #847a62, background color: #f8f4e8, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Loading the stylesheet 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"style-src 'self' 'unsafe-inline'\". Note that 'style-src-elem' was not explicitly set, so 'style-src' is used as a fallback. The action has been blocked.",
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Loading the stylesheet 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"style-src 'self' 'unsafe-inline'\". Note that 'style-src-elem' was not explicitly set, so 'style-src' is used as a fallback. The action has been blocked.",
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".column-open > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-open > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-replied > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(2) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-visit_booked > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-visit_booked > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-won > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-won > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".column-open > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-open > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-replied > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(2) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-visit_booked > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-visit_booked > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-won > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-won > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/customers",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/activity",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/activity",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".table-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/activity",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "dark",
+      "width": 360,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "dark",
+      "width": 768,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Loading the stylesheet 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"style-src 'self' 'unsafe-inline'\". Note that 'style-src-elem' was not explicitly set, so 'style-src' is used as a fallback. The action has been blocked.",
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Loading the stylesheet 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"style-src 'self' 'unsafe-inline'\". Note that 'style-src-elem' was not explicitly set, so 'style-src' is used as a fallback. The action has been blocked.",
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".column-open > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-open > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-replied > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(2) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-visit_booked > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-visit_booked > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-won > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-won > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".column-open > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-open > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-replied > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "article:nth-child(2) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-visit_booked > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-sage.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.82 (foreground color: #a9b0b7, background color: #e4ede1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-visit_booked > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-won > .column-cards > article:nth-child(1) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".column-won > .column-cards > article:nth-child(2) > .estimate-card-next > .avatar-peach.avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.76 (foreground color: #a9b0b7, background color: #f4e4da, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/estimates/est_553d931a71d44eacb61d3364af880847",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/inbox/conv_e4aa4634452b467da4202eccb1a483c1",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/customers",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/customers/cust_f9780a1e5ee444d1a1fb02bb444dc7fa",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/imports/org_coolbreeze_demo_bulk_import_3",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/activity",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/activity",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "nodes": [
+            {
+              "target": [
+                "select"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [
+        "Connecting to 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss:\". The action has been blocked."
+      ],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    }
+  ]
+}

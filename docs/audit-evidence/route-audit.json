@@ -1,0 +1,2723 @@
+{
+  "generatedAt": "2026-12-03T12:09:40.293Z",
+  "origin": "http://localhost:3000",
+  "mode": "four-width",
+  "excluded": [
+    "/",
+    "/login",
+    "/signup",
+    "/forgot-password",
+    "/reset-password/:token",
+    "/invite/:token",
+    "/unsubscribe/:token",
+    "/privacy",
+    "/terms",
+    "/admin",
+    "/admin/organizations",
+    "/admin/organizations/:id",
+    "/admin/users",
+    "/admin/system"
+  ],
+  "results": [
+    {
+      "route": "/q/[redacted]",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/calls",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/calls",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/customers",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/customers",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/imports",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/imports",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/activity",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/activity",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/calls",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/calls",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/customers",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/customers",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/imports",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/imports",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/activity",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/activity",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/calls",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/calls",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/customers",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/customers",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/imports",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/imports",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/activity",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/activity",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": null,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/calls",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/calls",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/customers",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/customers",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/imports",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/imports",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/activity",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/activity",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/q/[redacted]",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/q/[redacted]",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/onboarding",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/onboarding",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/estimates",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/estimates/est_9c97bcf9cd8e418e9a0607eb6ddd70c4",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/inbox",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/inbox/conv_d114907718fa4c70974db51228a1ba9d",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/calls",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/calls",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/calls/org_coolbreeze_call_0",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/calls/org_coolbreeze_call_0",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/schedule",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/schedule",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/customers",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/customers",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/customers/cust_a00553c498084f098ed87f6c9b12172a",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/sequences",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/sequences/org_coolbreeze_seq_followup",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/sequences/org_coolbreeze_seq_followup",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/campaigns",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/campaigns",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/imports",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/imports",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/imports/import_91cedd3071a84783b846b99839a0106c",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/analytics",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/analytics",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/reports/recovered",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/reports/recovered",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/activity",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/activity",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/activity",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/business",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/business",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/sending",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/sending",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/attribution",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/attribution",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/connectors",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/connectors",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/team",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/team",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/account",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/account",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/app/settings/data",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "resolvedPath": "/app/settings/data",
+      "themeApplied": "dark",
+      "overflow": false,
+      "violations": []
+    }
+  ]
+}

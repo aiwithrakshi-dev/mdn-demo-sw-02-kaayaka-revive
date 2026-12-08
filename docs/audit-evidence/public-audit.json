@@ -1,0 +1,565 @@
+{
+  "generatedAt": "2026-12-03T12:22:23.515Z",
+  "results": [
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/login",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/login",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/login",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/login",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/login",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/login",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/login",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/login",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/login",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/login",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    }
+  ]
+}

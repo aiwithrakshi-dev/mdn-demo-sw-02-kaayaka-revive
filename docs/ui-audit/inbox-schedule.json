@@ -1,0 +1,78 @@
+{
+  "module": "client/src/pages/InboxSchedule.tsx",
+  "routes": [
+    "/app/inbox",
+    "/app/inbox/:id",
+    "/app/schedule"
+  ],
+  "findings": [
+    {
+      "severity": "high",
+      "location": "client/src/pages/InboxSchedule.tsx:77 and :584; client/src/components/primitives.tsx:205-222",
+      "issue": "Evidence: both InboxPage and SchedulePage return the same generic Loading component whenever workspace data is absent. That primitive renders a dashboard-shaped title, description, four-card grid, and large chart skeleton, which does not match either the inbox three-column conversation workspace or the schedule calendar/list. This is skeleton misuse rather than a missing shimmer effect: the shimmer exists, but its geometry gives no preview of the route that is loading.",
+      "fix": "Add route-specific skeletons: an inbox skeleton with list rows, thread header/message bubbles/composer, and context panel; and a schedule skeleton with toolbar, crew/date grid or visit rows. Keep stable dimensions to avoid layout shift, preserve the existing shimmer token, and mark decorative skeleton blocks aria-hidden while retaining one concise status announcement."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/pages/InboxSchedule.tsx:58-60, :77, and :570-584; client/src/components/primitives.tsx:224-236",
+      "issue": "Evidence: the module reads only data from useWorkspace and has no error or retry branch; when data is not present it always renders Loading. The shared ErrorState exists but is not imported or used here. Hypothesis: if the workspace request fails while exposing an error state, these pages can remain in a loading-looking state or provide no recovery path.",
+      "fix": "Consume the workspace hook's error/retry contract (or add an equivalent module-level error state) and render ErrorState with a retry action instead of treating every missing-data case as loading. Keep the loading branch limited to an actual pending state and preserve the current page shell around the error state."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/pages/InboxSchedule.tsx:226-239, :258-271, :354-373, :601-615, :858-877, and :910-943",
+      "issue": "Evidence: resolve/reopen, AI takeover/resume, send reply, move visit, save visit, complete visit, and cancel visit actions all catch failures with empty handlers or an empty catch block. Most of these controls also have no local pending/error presentation; only the reply and save forms pass loading to Button. A failed action therefore gives no visible error or retry affordance and can leave the user unsure whether state changed.",
+      "fix": "Track pending action IDs per conversation/visit, disable the affected control while the request is in flight, and surface the caught error inline near the control or through the existing toast system with a retry path. Do not clear composer/modal state on failure; keep numeric amounts and right-aligned times unchanged."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/core.css:1193-1200, :1351-1370, :1568-1572, :1724-1740, :1976-1979, :2315-2318, and :2524-2539; client/src/index.css:2194-2200 and :2436-2439",
+      "issue": "Evidence: several controls are visually compact below the shared mobile 44px target: the AI banner action has no minimum height, composer Reply/Internal note tabs use 3px vertical padding, empty calendar slots are 28px high, schedule navigation IconButtons are overridden to 30-34px, and inbox filter tabs have no mobile minimum height. Their flex alignment centers the icon and label visually, but the hit area is still small and inconsistent with the shared mobile primitive rule.",
+      "fix": "Give every actionable compact control a minimum 44px touch box on mobile (or at least 40px where the control is deliberately secondary), using internal padding/line-height so the visual treatment remains dense. Keep display:flex, align-items:center, and justify-content:center for icon-label baselines; do not solve this by changing text alignment or numeric columns."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/core.css:2321-2323 and :2455-2457; client/src/index.css:2140-2173",
+      "issue": "Evidence: the mobile inbox workspace uses height calc(100dvh - 305px) plus min-height:480px, then the later shared rule raises its minimum to 580px. The same viewport also contains the page heading, filter tabs, demo/top shell, and a fixed bottom navigation bar. Hypothesis: on short phones this forces a long nested workspace and makes the composer/context panel require excessive page scrolling or sit behind the bottom nav.",
+      "fix": "Replace the hard 580px mobile minimum with a viewport-aware clamp that accounts for the page header/filter stack and safe-area bottom navigation, and use min-height:0 for the nested thread/list so only the intended message/list region scrolls. Verify at 360px-wide and short-height devices with the composer visible."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/InboxSchedule.tsx:347-351; client/src/index.css:1126-1154; client/src/index.css:2446-2453",
+      "issue": "Evidence: an empty conversation renders the shared EmptyState, whose min-height is 300px, inside the flexing thread-messages scroller; the mobile override only lowers the textarea height and sets thread-messages min-height, not the nested empty state's min-height. Hypothesis: a new/empty conversation on a short phone reserves an oversized blank block and pushes the composer below the fold, making the primary next action hard to find.",
+      "fix": "Add an inbox-specific empty-thread treatment with a smaller responsive min-height (for example, one message viewport on mobile), a compact illustration/icon, and a clear relation to the composer/simulate action. Keep the full 300px empty-state treatment for standalone list/search empties where the space is useful."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/core.css:2549-2563; client/src/pages/InboxSchedule.tsx:963-998",
+      "issue": "Evidence: on mobile, .schedule-list > button > .badge is explicitly hidden, while VisitList uses Status as the only textual visit-status indicator in each row. The mobile row therefore removes status information that remains visible on desktop; color/type text alone does not communicate completed/cancelled/etc. state.",
+      "fix": "Retain a compact Status badge or an explicit status text/icon in the mobile row, allowing the customer/type/area block to wrap or truncate independently. Preserve .list-visit-time's align-items:flex-end and tabular/right-aligned time treatment while reserving a stable status slot."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/InboxSchedule.tsx:704-714 and :741-755; client/src/pages/core.css:1576-1580, :1645-1650, :1685-1704",
+      "issue": "Evidence: the desktop calendar columns bottom out at 95px per day, while crew skills, customer names, and area strings have no consistent max-width/ellipsis or overflow-wrap strategy. Visit names use overflow:hidden/text-overflow but no white-space rule, and crew skills/areas can wrap unpredictably inside dense cells. Hypothesis: long Indian names, multilingual labels, or multiple skills can create uneven row heights and visually crowded cards or overflow at tablet widths.",
+      "fix": "Define min-width:0 plus a deliberate one- or two-line clamp for crew skills, customer names, and area metadata; add title/accessible full-text exposure for truncated values. Keep the calendar horizontally scrollable at its documented minimum and do not shrink the time/numeric treatment; use a stable card min-height only where it prevents row jitter."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/InboxSchedule.tsx:71-75; client/src/index.css:2314-2321",
+      "issue": "Evidence: the conversation auto-scroll calls scrollTo with behavior:'smooth' directly in JavaScript on every conversation/message-count change. The global reduced-motion rule changes CSS scroll-behavior, but the module does not check prefers-reduced-motion before requesting an explicit smooth scroll. This is a reduced-motion gap and can also animate unexpectedly when switching conversations.",
+      "fix": "Read the reduced-motion media query before scrolling and use behavior:'auto' for reduced-motion users; also prefer an instant jump on conversation changes and reserve smooth scrolling for genuinely new inbound/outbound messages. Keep the existing 150-180ms interaction motion budget."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/InboxSchedule.tsx:451-457 and :463-477",
+      "issue": "Evidence: the customer context renders '{customer?.area || estimate?.area}, Karnataka', contact rows with possibly undefined phone/language/owner data, and a profile link using customer?.id without guarding the missing customer case. This can produce 'undefined, Karnataka', empty icon-only rows, or a /app/customers/undefined destination when a conversation has incomplete linkage.",
+      "fix": "Render each context datum conditionally with a useful fallback such as 'Area not available' or 'No phone on file'; only render the profile Link when customer?.id exists, otherwise show a non-link fallback. Keep the context section spacing consistent when optional rows are absent."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/InboxSchedule.tsx:1-53, :112-126, and :616-625; client/src/pages/core.css:1011-1020 and :1573-1772",
+      "issue": "Evidence: this module imports no GSAP or other route-level motion helper, and the module-specific styles provide no entry/reveal or state-transition treatment for the inbox workspace, schedule panel, filters, or visit cards beyond shared button transitions. The explicit polish request therefore is not represented in the module. This is a visual-polish gap, not a reason to add decorative motion.",
+      "fix": "Add one restrained, scoped entrance treatment for the page header plus primary workspace/panel (CSS keyframes or GSAP context is acceptable), and small state transitions for selected conversation/visit-card updates. Gate the effect with prefers-reduced-motion and avoid animating large message lists or delaying usable controls."
+    }
+  ],
+  "report_path": "/home/ubuntu/kaayaka/docs/ui-audit/inbox-schedule.json",
+  "summary": "Audited the only two exported views in this module: InboxPage and SchedulePage. App.tsx maps them to /app/inbox, /app/inbox/:id, and /app/schedule; there are no settings or admin branches handled by InboxSchedule.tsx. Highest-priority concerns are the generic dashboard skeleton used for both routes, absent data-error/retry rendering, and silently swallowed mutation failures. Medium-priority concerns cover mobile touch targets and workspace height, oversized empty-thread loading/empty space, hidden mobile visit statuses, long-content overflow in the calendar, explicit smooth scrolling that is not reduced-motion aware, incomplete customer fallbacks, and the lack of restrained route-level polish. Evidence did not show a high-confidence max-width misalignment or numeric right-alignment defect; retain the existing right-aligned visit times and money values while making the targeted fixes. This is a source audit and not production acceptance."
+}

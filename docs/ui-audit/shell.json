@@ -1,0 +1,96 @@
+{
+  "module": "client/src/components/AppShell.tsx",
+  "routes": [
+    "/app",
+    "/app/estimates",
+    "/app/estimates/:id",
+    "/app/inbox",
+    "/app/inbox/:id",
+    "/app/schedule",
+    "/app/analytics",
+    "/app/reports/recovered",
+    "/app/customers",
+    "/app/customers/:id",
+    "/app/calls",
+    "/app/calls/:id",
+    "/app/sequences",
+    "/app/sequences/:id",
+    "/app/imports",
+    "/app/imports/:id",
+    "/app/campaigns",
+    "/app/activity",
+    "/app/onboarding",
+    "/app/settings (redirects to /app/settings/business)",
+    "/app/settings/:section (business, sending, attribution, connectors, team, account, data; unknown sections fall back to business)",
+    "/admin",
+    "/admin/organizations",
+    "/admin/organizations/:id",
+    "/admin/users",
+    "/admin/system",
+    "/admin/* (unknown admin paths redirect to /admin)"
+  ],
+  "findings": [
+    {
+      "severity": "high",
+      "location": "client/src/components/AppShell.tsx:209-213; client/src/index.css:1293-1299",
+      "issue": "Evidence: the sidebar has one collapse IconButton, but the collapsed-state CSS sets `.sidebar-collapsed .sidebar-brand > .icon-btn` to `display: none`; no other expand control is rendered in the topbar or page. Impact: after collapsing on desktop, users cannot restore the 240px sidebar without reloading or relying on an undiscoverable external state, and the collapsed icon-only navigation has no visible recovery affordance.",
+      "fix": "Keep the same control rendered in the collapsed state with an `Expand sidebar` label/title, swap to a right-pointing panel icon or rotate the current icon, and give it the shared 40px desktop touch box. Add a small-screen regression check so the drawer close/expand behavior remains distinct from desktop collapse."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/components/AppShell.tsx:307-310, 327-335, 449-475, 545-557, 589-595; client/src/components/RoleBoundary.tsx:15-19",
+      "issue": "Evidence: the `isAdmin` shell still renders Help & resources linking to `/app/imports`, profile Account settings linking to `/app/settings/account`, command quick actions for `/app/estimates` and `/app/imports`, and a workspace notification read mutation. RoleBoundary confirms platform admins are redirected from any `/app` path to `/admin`. Impact: admin users are offered controls that leave the admin surface and either redirect back or call a workspace-only endpoint; this is a confirmed role-specific dead-end/error-prone experience.",
+      "fix": "Make the shell action set role-aware: hide or replace workspace Help, Account settings, command quick actions, and notification actions for `isAdmin`; provide admin-safe destinations (admin overview/system/help) or omit unavailable actions. Keep theme and sign-out available. Also make the mobile admin navigation expose the four admin links directly or label the drawer path clearly."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/index.css:619-629, 742-748, 793-812; client/src/pages/operations.css:1-7",
+      "issue": "Evidence: the topbar uses fixed 32px side padding and has no shared max-width, while `.page-content` is max-width 1660px with `margin: 0 auto`; the footer uses independent 32px margins; Operations then adds a separate 1120px max-width and `margin: 0 auto` inside page-content. At wide desktop widths the page content shifts inward relative to the breadcrumb/footer, and Operations headers shift again relative to dashboard/core pages. Impact: the shell does not maintain the requested common left grid across dashboard, core, operations, settings, and admin routes; alignment differences are visible even when routes share the same shell.",
+      "fix": "Introduce one shell content-grid primitive/variable for topbar, banner, page content, and footer (for example a shared max-width plus identical inline padding). Let the operational surface preserve its 1120px readable max width but anchor it to that grid (`margin-inline-start: 0` within the shared inner grid) instead of independently centering a second container. Verify at 1440px, 1660px, 1920px, and 2560px."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/components/AppShell.tsx:146-168, 273-287; client/src/index.css:518-521",
+      "issue": "Evidence: navigation visibility is role-filtered before rendering, but the visual group break is based on the post-filter array index (`i === 6`). The same CSS break therefore lands before different labels for owner, sales_manager, sales_rep, and dispatcher menus. Impact: navigation grouping and spacing are inconsistent by role and can separate Settings or Analytics rather than the intended secondary group.",
+      "fix": "Encode a stable `group`/`showBreakBefore` property in the `nav` metadata and render the break from that semantic property (or insert explicit group headings), never from the filtered index. Test every role’s available menu at desktop and collapsed widths."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/index.css:247-258, 420-423, 659-670, 732-736; client/src/components/AppShell.tsx:397-405",
+      "issue": "Evidence: desktop IconButton controls are 34x34px, the sidebar collapse button is overridden to 20px wide, the command control is only 32px high, and the demo-banner dismiss button has no minimum size or padding around its 15px icon. Impact: these shell controls fall below the design document’s 38–40px desktop control intent; the collapse and banner-close affordances are especially easy to miss or hit inaccurately, while the icon/label centering is visually correct but the hit boxes are not.",
+      "fix": "Use a minimum 40x40px interactive box for desktop icon buttons and the collapse control, keep the icon visually 16–19px, raise the command trigger to at least 36–38px, and give the banner dismiss button a 40–44px box with centered content. Preserve the existing 44px mobile override and visible focus ring."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/components/AppShell.tsx:196-203; client/src/index.css:1917-1937",
+      "issue": "Evidence: the mobile sidebar is a CSS-transformed `<aside>` with a separate scrim button; the module does not implement Escape handling, focus capture/return, `aria-expanded`/`aria-controls` state on the open-navigation trigger, or modal/drawer semantics. Impact: keyboard and assistive-technology users can retain focus behind the drawer and may not have a deterministic way to close it; this is particularly awkward on `/admin` where the mobile bottom bar only exposes More.",
+      "fix": "Implement the drawer with a focus-managed dialog/sheet primitive or add equivalent behavior: `aria-expanded` and `aria-controls` on the trigger, `aria-hidden`/modal semantics for the drawer, Escape-to-close, focus trap while open, and focus restoration to the trigger. Keep the scrim as a pointer alternative, not the only close path."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/components/AppShell.tsx:109-110, 411-415; client/src/components/primitives.tsx:205-221; client/src/pages/Operations.tsx:2963-2965",
+      "issue": "Evidence: the shell correctly uses an animated skeleton rather than a spinner, but every auth/workspace/admin loading path renders the same dashboard-shaped title, four-card grid, and chart skeleton. Operations admin also uses this generic skeleton after its own header/tabs are already visible. Impact: Inbox, settings, customer detail, admin tables, and onboarding show misleading dashboard geometry and lose the page’s expected header/toolbar context during load; this is skeleton misuse rather than a missing loader.",
+      "fix": "Create route/view-aware skeleton variants: preserve the current page heading and approximate panel/table/form geometry for each family, use a compact list/detail skeleton for operations and admin, and keep the skeleton inside the shell’s common grid. Retain `role=status`/`aria-busy`, announce a useful view name, and keep the existing reduced-motion rule."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/components/AppShell.tsx:454-519; client/src/index.css:1198-1239",
+      "issue": "Evidence: command search renders quick actions only when empty and result rows when matched, but has no explicit no-results state and no loading/error branch; a non-empty search with no estimate/customer match leaves the modal’s result region blank. For admins, `d` is intentionally absent because the shell skips workspace loading, so every non-empty search is blank. Impact: users cannot tell whether search is still loading, failed, or found nothing.",
+      "fix": "Add explicit `Searching…`, `No estimates or customers found`, and retry/error states, with a clear reset-search action. Gate workspace search data on `!isAdmin` and provide admin-safe search targets or hide the command trigger for admins. Keep monetary result values in a fixed right-side column with `text-align: right` and tabular numerals."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/index.css:425-468; client/src/DESIGN.md:15-34",
+      "issue": "Evidence: the organization monogram uses hard-coded light-theme colors (`#edf4f4` and `#3c6464`) and has no `.dark` override, while the rest of the shell is tokenized and the design explicitly defines dark semantic surfaces. Impact: the org switch control can look like a bright pasted-on chip in dark mode and its icon/text contrast and visual weight do not follow the dark surface system.",
+      "fix": "Replace the monogram colors with semantic tokens (for example a dedicated muted accent surface/foreground) and define explicit `.dark` values. Check the collapsed monogram and the full org switch in both themes, including hover and focus states."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/index.css:742-748; client/src/pages/operations.css:1-7, 1219-1245",
+      "issue": "Evidence: Operations adds 30px horizontal padding inside the shell’s already padded `.page-content` (32px desktop, 18px mobile), and adds 14px more at <=680px. Impact: operations/settings/admin/onboarding content starts roughly 62px from the main column edge on desktop and 32px on small mobile, while core pages use only the shell gutter; the extra nested gutter compresses tables, toolbars, and page headings and makes component spacing feel off-scale.",
+      "fix": "Separate readable max width from horizontal gutter: keep the 1120px Operations max width, but remove its duplicate inline padding when it is inside `.page-content`, or expose a shared shell gutter token and consume it exactly once. Recheck 360px/390px forms, settings tabs, and horizontally scrolling tables after the grid correction."
+    }
+  ],
+  "report_path": "/home/ubuntu/kaayaka/docs/ui-audit/shell.json",
+  "summary": "Read-only source audit of AppShell and every authenticated route it wraps. Coverage includes core dashboard/estimates/inbox/schedule/analytics/report views, Operations customers/calls/sequences/imports/campaigns/activity/onboarding, all seven settings branches, and platform admin overview/organisations/organisation detail/users/system health plus invalid-path redirects. Highest-priority fixes are restoring a collapsed sidebar, removing workspace-only actions from the admin shell, and establishing one shared left grid instead of independently centered containers. Skeleton loading and reduced-motion support exist, but the loading geometry is generic across unrelated views. This is targeted source evidence, not production acceptance or a browser/accessibility certification."
+}

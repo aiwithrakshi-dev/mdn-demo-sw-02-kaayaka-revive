@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2026-12-03T12:40:41.468Z",
+  "scope": "Persisted original items plus explicit recorded final-amount adjustment; no quoted unit price changed",
+  "results": [
+    {
+      "theme": "light",
+      "width": 360,
+      "language": "kn",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "language": "kn",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "language": "kn",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "language": "kn",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "width": 1920,
+      "language": "kn",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "language": "kn",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "language": "kn",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "language": "kn",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "language": "kn",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "width": 1920,
+      "language": "kn",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "language": "en",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "language": "hi",
+      "sum": 76500,
+      "total": 76500,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    }
+  ]
+}

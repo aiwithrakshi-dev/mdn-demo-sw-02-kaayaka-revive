@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-12-03T13:59:02.234Z",
+  "note": "All mutations intercepted and return synthetic failure; no test form writes to the shared database.",
+  "results": [
+    {
+      "name": "protected routes have exactly one motion owner",
+      "passed": true
+    },
+    {
+      "name": "normal-motion repeated navigation cleans up without a boundary",
+      "passed": true
+    },
+    {
+      "name": "desktop sidebar collapses and expands",
+      "passed": true
+    },
+    {
+      "name": "command search keyboard open, empty results, clear and Escape",
+      "passed": true
+    },
+    {
+      "name": "mobile navigation traps focus and Escape returns focus",
+      "passed": true
+    },
+    {
+      "name": "mobile table scroll stays within its region and text buttons fit",
+      "passed": true
+    },
+    {
+      "name": "invalid settings redirects before a mismatched form is shown",
+      "passed": true
+    },
+    {
+      "name": "consent has pending feedback, duplicate protection and inline recovery",
+      "passed": true
+    },
+    {
+      "name": "activity refresh retains content and marks its button busy",
+      "passed": true
+    },
+    {
+      "name": "route skeleton announces once and reduced motion stops shimmer",
+      "passed": true
+    },
+    {
+      "name": "failed workspace loads show retry and recover without clearing saved data",
+      "passed": true
+    },
+    {
+      "name": "reduced-motion toggle and normal-motion re-entry stay visible",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

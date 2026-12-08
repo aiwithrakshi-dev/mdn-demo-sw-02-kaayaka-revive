@@ -1,0 +1,77 @@
+{
+  "module": "client/src/pages/Estimates.tsx",
+  "routes": [
+    "/app/estimates (Estimates list with board/table view via ?view=board|table and status/temperature/search filters)",
+    "/app/estimates/:id (EstimateDetail)"
+  ],
+  "findings": [
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Estimates.tsx:124, 1122; client/src/components/AppShell.tsx:411-415; client/src/components/primitives.tsx:205-221",
+      "issue": "Evidence: both route components fall back to the shared Loading component, while AppShell also uses that same fallback before rendering the route. The skeleton is shaped as a title, description, four metric cards, and a chart, so it does not resemble either the Estimates board/table or the EstimateDetail header/timeline/sidebar. This will produce a visible loading-to-content layout shift and weakens the requested page-specific skeleton treatment.",
+      "fix": "Add route-shaped skeletons in this module: a board skeleton with the summary, toolbar, six column headers and card rows; a table skeleton with column-aligned rows; and a detail skeleton with header/actions, timeline, and sidebar panels. Keep AppShell's generic fallback only for the shell, or pass a page-aware fallback through the route Suspense boundary. Preserve aria-busy/role=status and reduced-motion behavior."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Estimates.tsx:1020-1029; client/src/components/primitives.tsx:205-221",
+      "issue": "Evidence: BookVisitDialog renders the full dashboard-style Loading skeleton inside a modal while visit slots load. The skeleton includes a four-card grid and a 350px chart, which is disproportionate to the slot-list content and can make the dialog feel vertically unstable or needlessly scrollable.",
+      "fix": "Replace this branch with a compact slot-list skeleton: three or four 56-72px rows matching .slot-list > button, plus a stable modal-actions placeholder. Keep the modal title/description visible so the loading state retains context."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/core.css:41-51, 127-136, 208-218, 292-307; client/src/index.css:1057-1065, 2401-2403; client/src/pages/Estimates.tsx:374-390, 395-405, 419-430",
+      "issue": "Evidence: several actionable controls bypass the shared mobile 44px target rule (which only covers .btn and .icon-btn at index.css:2436-2439). View-toggle buttons have no desktop minimum and are explicitly only 30px high on mobile; column plus, drag-handle, sortable-header buttons, native table checkboxes, and card status selects remain compact (the status select is only 30-32px high). These controls are centered visually but their hit areas are too small for touch, especially on the board and table variants.",
+      "fix": "Give every actionable control a 44px minimum hit box without enlarging the visual glyph: use min-width/min-height:44px with centered inner icon styling for the column plus and drag handle, set mobile view-toggle and card-status controls to at least 44px, add padding/min-height to sortable header buttons, and wrap row/select-all checkboxes in 44px labels. Keep the dense table row height and numeric alignment unchanged."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Estimates.tsx:395-405, 450-452; client/src/index.css:1042-1069, 170-176",
+      "issue": "Evidence: the main table's Amount header and cells do not carry text-right, while global table styling is text-align:left and .money only enables tabular numerals/nowrap. The line-items table correctly applies text-right, so the two estimate surfaces are inconsistent and the primary amount column is not numerically right-aligned.",
+      "fix": "Add text-right to the main Amount th/td and make the sortable header button justify-content:flex-end while retaining its arrow gap. Keep .money for tabular numerals and nowrap; do not alter the existing line-items right alignment."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Estimates.tsx:1396-1427; client/src/pages/core.css:818-827",
+      "issue": "Evidence: the Line items tab always renders a table body from e.items?.map without an empty branch, so missing/empty items produce only headers and a total row with no explanation. The table is also not wrapped in .table-wrap and .line-items has no overflow rule, so long descriptions can force horizontal overflow on narrow detail screens.",
+      "fix": "Render a compact 'No line items recorded' row or EmptyState when e.items is absent/empty, while preserving the total row. Wrap the table in the shared .table-wrap (or set overflow-x:auto on .line-items) and keep Qty/Amount right-aligned."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/core.css:365-411, 1940-2011, 2168-2185; client/src/pages/Estimates.tsx:1144-1171",
+      "issue": "Evidence: the detail header uses a separate custom layout rather than PageHeader; at widths up to 1020px the left block is capped at 65% and the right total receives a magic padding-top:30px, then at 768px the total changes to a separate left-aligned row. As the eyebrow/title metadata wraps, these breakpoint-specific offsets can leave the amount visually out of alignment with the title and actions.",
+      "fix": "Use an explicit two-column header grid (minmax(0,1fr) plus an auto total column) with align-items:start and a consistent gap; let the total stack naturally below the title at the mobile breakpoint. Remove the 30px padding offset and align the action row to the same content grid."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/core.css:1-21, 58-67, 92-98, 162-170, 338-352; client/src/pages/DESIGN.md:40-45",
+      "issue": "Evidence: the Estimates board mixes several off-grid values (14px board gap, 13px/15px column-header padding, 11px card gap, 9px/15px bulk-toolbar spacing) while the documented system calls for a 4px spacing grid and shared panels use 20px/16px rhythms. The resulting board rhythm is close but not consistent with the common shell spacing scale.",
+      "fix": "Normalize the board rhythm to 4px increments without changing density: use 16px board gap, 12px card gap, 16px/12px column-header padding, and 8px/12px control gaps/padding. Apply the same spacing scale to bulk-toolbar and view-toggle, then recheck the shared page-heading-to-toolbar gap."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/core.css:74-82, 180-181, 208-216, 292-306",
+      "issue": "Evidence: light-theme literals remain in interactive board styling: pipeline-column background/border are overridden for dark mode, but estimate-card hover border (#b6bab8), drag-handle color (#aaa), and the card-status select's embedded arrow color (#747a80) have no dark-mode counterpart. These values can create brighter-than-intended hover/affordance contrast and theme drift.",
+      "fix": "Replace interactive literals with semantic tokens such as var(--border), var(--ink-2), and color-mix() from the active theme; add an explicit dark override for the hover border if a stronger affordance is needed. Prefer a currentColor/CSS-based chevron over a fixed-color data URI, or provide a dark data-URI override."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/core.css:58-67, 2109-2117; client/src/pages/Estimates.tsx:334-345",
+      "issue": "Evidence: the mobile board keeps min-height:500px while max-height is calc(100dvh - 355px). On a short phone viewport, the 500px minimum wins over the much smaller max-height, in addition to the page heading, summary, and toolbar above it. This creates an unnecessarily tall vertical surface before the user can reach the board hint and following content, even though the columns already scroll horizontally.",
+      "fix": "Use a bounded mobile board height such as height/min-height:clamp(360px, calc(100dvh - 355px), 500px) and keep column-cards internally scrollable. Retain a useful minimum for normal phones, but avoid forcing 500px on short viewports."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/core.css:1-21, 2070-2083",
+      "issue": "Evidence: the mobile media query removes the final pipeline-summary span and its divider, hiding the hot-opportunity count entirely on small screens. The desktop summary presents three decision metrics, but mobile silently drops one rather than reflowing it, reducing information parity.",
+      "fix": "Keep all three metrics available by stacking or wrapping the summary into two rows at mobile widths, or expose the hot count in a compact second line/scrollable summary. Do not rely on display:none for a business metric unless an equivalent labelled summary is rendered elsewhere."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Estimates.tsx:1-54, 327-355; client/src/pages/core.css:80-82; client/src/index.css:2314-2322",
+      "issue": "Evidence: this module has no GSAP usage or view-level entrance/transition treatment; the board only has a 150ms CSS transition on column background/border, while board/table switching and card insertion/removal are static. The project already declares gsap/@gsap/react, and the product request calls for tasteful 21st.dev-style polish, so the module currently misses the requested motion layer. This is a polish gap, not a reason to add decorative animation.",
+      "fix": "Add a restrained, scoped GSAP context for board-column/card entrance and view-mode changes (opacity/translateY or a short stagger), with cleanup on unmount and an explicit prefers-reduced-motion guard matching index.css. Avoid animating numeric totals or delaying interaction; preserve the existing drag behavior and 120-220ms motion intent."
+    }
+  ],
+  "report_path": "/home/ubuntu/kaayaka/docs/ui-audit/estimates.json",
+  "summary": "Audited the two routes handled by Estimates.tsx: the estimates board/table and estimate detail. The most actionable issues are route/modal loading skeletons that do not match their content, undersized raw touch controls, missing right alignment on the main Amount column, line-item overflow/empty-state gaps, breakpoint-specific detail-header offsets, and mobile information loss from hiding the hot-opportunity metric. Shared shell error handling exists in AppShell and action failures surface through the global useActions toast; this report therefore does not claim a missing workspace error boundary or production acceptance."
+}

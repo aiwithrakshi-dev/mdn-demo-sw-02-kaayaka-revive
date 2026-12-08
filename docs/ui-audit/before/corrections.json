@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-03T13:56:48.206Z",
+  "baselineSha": "830dc1a9069eacfd9d9b8d7f52d76cbafaaf1f58",
+  "note": "Original two files captured the prior view during a lazy-route swap. Reconstructed from the exact pre-UI checkpoint with a read-only snapshot. No database writes.",
+  "results": [
+    {
+      "name": "estimates",
+      "path": "/app/estimates",
+      "width": 1280,
+      "heading": "Your next jobs are already here"
+    },
+    {
+      "name": "customers",
+      "path": "/app/customers",
+      "width": 1280,
+      "heading": "Customers"
+    }
+  ]
+}

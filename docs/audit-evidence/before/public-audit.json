@@ -1,0 +1,359 @@
+{
+  "generatedAt": "2026-12-03T11:07:08.647Z",
+  "results": [
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".preview-status"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #d9541e, background color: #ffffff, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".preview-chat-head > .badge-orange.badge"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.6 (foreground color: #d9541e, background color: #fff0e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".audience-kicker"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.47 (foreground color: #d9541e, background color: #efefea, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".active[data-loc=\"client/src/pages/Public.tsx:60\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #d9541e, background color: #ffffff, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".proof-ai"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #d9541e, background color: #ffffff, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(3) > .badge-orange.badge"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.6 (foreground color: #d9541e, background color: #fff0e9, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/login",
+      "theme": "light",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "light",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "light",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "light",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "light",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "light",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".public-header-cta"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.15 (foreground color: #5a6067, background color: #2f49c4, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".preview-status"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #d9541e, background color: #ffffff, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".preview-chat-head > .badge-orange.badge"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.6 (foreground color: #d9541e, background color: #fff0e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".audience-kicker"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.47 (foreground color: #d9541e, background color: #efefea, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".active[data-loc=\"client/src/pages/Public.tsx:60\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #d9541e, background color: #ffffff, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".proof-ai"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4 (foreground color: #d9541e, background color: #ffffff, font size: 6.8pt (9px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(3) > .badge-orange.badge"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.6 (foreground color: #d9541e, background color: #fff0e9, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/login",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".preview-avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.39 (foreground color: #ffffff, background color: #8ea2ff, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".proof-avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.39 (foreground color: #ffffff, background color: #8ea2ff, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/login",
+      "theme": "dark",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "dark",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "dark",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "dark",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "dark",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "dark",
+      "width": 360,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".preview-avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.39 (foreground color: #ffffff, background color: #8ea2ff, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".proof-avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.39 (foreground color: #ffffff, background color: #8ea2ff, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/login",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/signup",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/forgot-password",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/privacy",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/terms",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    },
+    {
+      "route": "/404",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "violations": []
+    }
+  ]
+}

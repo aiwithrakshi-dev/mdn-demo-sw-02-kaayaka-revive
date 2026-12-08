@@ -1,0 +1,7 @@
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+https://openfontlicense.org
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/kannada)

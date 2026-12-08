@@ -1,0 +1,66 @@
+{
+  "phase": "before",
+  "generatedAt": "2026-12-03T13:32:22.049Z",
+  "results": [
+    {
+      "name": "dashboard",
+      "path": "/app",
+      "width": 1280,
+      "file": "docs/ui-audit/before/dashboard-1280.png"
+    },
+    {
+      "name": "estimates",
+      "path": "/app/estimates",
+      "width": 1280,
+      "file": "docs/ui-audit/before/estimates-1280.png"
+    },
+    {
+      "name": "estimate-detail",
+      "path": "/app/estimates/est_1ae189f5e51641c9a588155c0c818b0b",
+      "width": 360,
+      "file": "docs/ui-audit/before/estimate-detail-360.png"
+    },
+    {
+      "name": "inbox",
+      "path": "/app/inbox",
+      "width": 1280,
+      "file": "docs/ui-audit/before/inbox-1280.png"
+    },
+    {
+      "name": "schedule",
+      "path": "/app/schedule",
+      "width": 360,
+      "file": "docs/ui-audit/before/schedule-360.png"
+    },
+    {
+      "name": "customers",
+      "path": "/app/customers",
+      "width": 1280,
+      "file": "docs/ui-audit/before/customers-1280.png"
+    },
+    {
+      "name": "sequences",
+      "path": "/app/sequences",
+      "width": 1280,
+      "file": "docs/ui-audit/before/sequences-1280.png"
+    },
+    {
+      "name": "imports",
+      "path": "/app/imports",
+      "width": 360,
+      "file": "docs/ui-audit/before/imports-360.png"
+    },
+    {
+      "name": "settings-business",
+      "path": "/app/settings/business",
+      "width": 1280,
+      "file": "docs/ui-audit/before/settings-business-1280.png"
+    },
+    {
+      "name": "login",
+      "path": "/login",
+      "width": 360,
+      "file": "docs/ui-audit/before/login-360.png"
+    }
+  ]
+}

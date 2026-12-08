@@ -1,0 +1,17 @@
+
+> kaayaka@1.0.0 test:e2e /home/ubuntu/kaayaka
+> playwright test
+
+
+Running 8 tests using 1 worker
+
+  ✓  1 tests/e2e/recovery.spec.ts:29:3 › Revenue recovery demo › demo chip fills only, and sign-in opens the seeded dashboard (10.4s)
+  ✓  2 tests/e2e/recovery.spec.ts:49:3 › Revenue recovery demo › create an estimate using the actual form (19.6s)
+  ✓  3 tests/e2e/recovery.spec.ts:86:3 › Revenue recovery demo › simulated Saturday reply creates a visit and timeline entries (31.5s)
+  ✓  4 tests/e2e/recovery.spec.ts:144:3 › Revenue recovery demo › public quote works without a session and supports Kannada (5.3s)
+  ✓  5 tests/e2e/recovery.spec.ts:168:3 › Revenue recovery demo › win amount is reflected consistently in workspace records (20.6s)
+  ✓  6 tests/e2e/recovery.spec.ts:199:3 › Revenue recovery demo › mixed CSV imports valid rows and offers row errors (11.7s)
+  ✓  7 tests/e2e/recovery.spec.ts:237:3 › Revenue recovery demo › public acceptance records intent without payment (24.8s)
+  ✓  8 tests/e2e/recovery.spec.ts:293:3 › Revenue recovery demo › fresh signup can import onboarding samples (21.4s)
+
+  8 passed (2.5m)

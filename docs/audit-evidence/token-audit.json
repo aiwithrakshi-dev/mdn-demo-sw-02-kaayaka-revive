@@ -1,0 +1,246 @@
+{
+  "generatedAt": "2026-12-03T12:23:29.822Z",
+  "fixtures": "Valid unconsumed demo reset/invite; unsubscribe confirmation not submitted",
+  "results": [
+    {
+      "route": "/reset-password/:token",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/invitation/:token",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/unsubscribe/:token",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/reset-password/:token",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/invitation/:token",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/unsubscribe/:token",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/reset-password/:token",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/invitation/:token",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/unsubscribe/:token",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/reset-password/:token",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/invitation/:token",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/unsubscribe/:token",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/reset-password/:token",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/invitation/:token",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/unsubscribe/:token",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/reset-password/:token",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/invitation/:token",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/unsubscribe/:token",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/reset-password/:token",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/invitation/:token",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/unsubscribe/:token",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/reset-password/:token",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/invitation/:token",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/unsubscribe/:token",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/reset-password/:token",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/invitation/:token",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/unsubscribe/:token",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/reset-password/:token",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/invitation/:token",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/unsubscribe/:token",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "module": "client/src/App.tsx",
+  "routes": [
+    "/",
+    "/login",
+    "/signup",
+    "/forgot-password",
+    "/reset-password/:token",
+    "/invite/:token",
+    "/q/:token",
+    "/unsubscribe/:token",
+    "/privacy",
+    "/terms",
+    "/app",
+    "/app/estimates",
+    "/app/estimates/:id",
+    "/app/inbox",
+    "/app/inbox/:id",
+    "/app/schedule",
+    "/app/analytics",
+    "/app/reports/recovered",
+    "/app/customers",
+    "/app/customers/:id",
+    "/app/calls",
+    "/app/calls/:id",
+    "/app/sequences",
+    "/app/sequences/:id",
+    "/app/imports",
+    "/app/imports/:id",
+    "/app/campaigns",
+    "/app/activity",
+    "/app/onboarding",
+    "/app/settings",
+    "/app/settings/:section",
+    "/admin",
+    "/admin/organizations",
+    "/admin/organizations/:id",
+    "/admin/users",
+    "/admin/system",
+    "/admin/*",
+    "/404",
+    "*"
+  ],
+  "findings": [
+    {
+      "severity": "high",
+      "location": "client/src/App.tsx:90-91; client/src/pages/Public.tsx:1857-1859",
+      "issue": "Evidence: both /privacy and /terms mount <Legal /> without a kind prop, while Legal defaults kind to privacy. The /terms route therefore renders the privacy document instead of the terms document.",
+      "fix": "Pass the route-specific prop explicitly (for example, use a small Terms element that renders <Legal kind=\"terms\" />), or resolve kind from the pathname inside the route component. Add a route-level test asserting distinct headings/content for /privacy and /terms."
+    },
+    {
+      "severity": "high",
+      "location": "client/src/App.tsx:115-127; client/src/pages/Operations.tsx:3497-3531; client/src/pages/Operations.tsx:1564-1584",
+      "issue": "Evidence: App.tsx advertises /app/imports/:id as a separate detail route, but the Operations dispatcher ignores params.id for resolvedSection === \"imports\" and always renders Imports. A deep link to an import id silently shows the import list/workflow rather than an import detail view.",
+      "fix": "Either implement an ImportDetail view and dispatch params.id to it, including a not-found state, or remove the :id route and change all links so the URL contract does not promise a detail page. Do not leave a misleading URL that renders a different view."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/App.tsx:79-81; client/src/components/primitives.tsx:205-222; client/src/index.css:1158-1193,1917-2267",
+      "issue": "Evidence: one global Suspense fallback is used for every lazy route, including landing, auth, quote, legal, 404, operations, and admin pages; the fallback is labelled \"Loading workspace\" and always draws a workspace title, four KPI cards, and a chart skeleton. Hypothesis: public/auth visitors see a visually incorrect app-shell skeleton during chunk loading, and nested admin/operations loads inherit the same geometry instead of reflecting their actual layout.",
+      "fix": "Use surface-aware fallbacks: a public/auth skeleton for public routes, an app-shell/page skeleton for protected routes, and an operations/admin table or form skeleton for those branches. Keep the existing shimmer and aria-busy behavior, but give each fallback an accurate accessible name and preserve reduced-motion handling."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/App.tsx:136-143; client/src/pages/Operations.tsx:2186-2193",
+      "issue": "Evidence: /app/settings/:section accepts any string, while Settings silently coerces an unknown section to business without changing the URL. A link or typo such as /app/settings/unknown displays Business settings while the address and navigation imply another section.",
+      "fix": "Validate the section at the route boundary and redirect invalid values to /app/settings/business with replace, or render a settings not-found state with a recovery link. Keep the seven supported branches explicit: business, sending, attribution, connectors, team, account, and data."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/index.css:619-628,742-746; client/src/pages/operations.css:1-7",
+      "issue": "Evidence: the topbar uses a fixed 32px content inset, .page-content is independently max-width:1660px and centered, and .ops-page is independently max-width:1120px and centered. On wide desktops the breadcrumb, core page heading, and operations page heading therefore land on different left columns; operations is double-centered rather than sharing a common content grid. Hypothesis: this is most visible on ultrawide screens and makes route-to-route scanning feel misaligned even though each page is internally consistent.",
+      "fix": "Define one shell content grid or shared left inset and align topbar, page-content, and route content to it. Keep the 1120px operations reading measure if desired, but use a deliberate grid-column/start alignment (or margin-left:0 within the shared container) instead of a second independent auto-centering rule."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/index.css:247-258,420-423,659-670,1959-1965,2436-2439",
+      "issue": "Evidence: the base icon button is 34px square, the sidebar collapse control overrides its width and min-width to 20px, and the desktop/mobile command trigger is 32px high/wide. The mobile override raises generic icon buttons to 44px but does not reliably override the more-specific sidebar-brand width rule. These controls are below a comfortable touch target, especially the collapse and search controls.",
+      "fix": "Give every interactive icon/command control a minimum 40px hit box on desktop and 44px on touch layouts, including .sidebar-brand > .icon-btn and .command-trigger. Preserve the visual icon size with padding rather than shrinking the hit area; keep labels/keyboard hints centered with flex alignment."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Operations.tsx:2815-2824,2846-2854; client/src/pages/operations.css:93-106",
+      "issue": "Evidence: the admin organisation table renders Members and Estimates as bare numeric cells with the default left text alignment, while the requested data-view rule is right-aligned numeric values with tabular figures. The table also has no numeric-column class to preserve this behavior across responsive overflow.",
+      "fix": "Add numeric header/cell classes (for Members, Estimates, and any other counts/amounts) with text-align:right and font-variant-numeric:tabular-nums; keep the existing customer/name columns left-aligned and do not alter money semantics. Apply the same rule to admin tables rendered by the /admin/* branches."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/pages/Operations.tsx:2917-2924,2955-2965",
+      "issue": "Evidence: the admin Refresh button is disabled while loading but is not given Button's loading prop, so it provides no progress indicator; the content below simultaneously swaps to the generic workspace Loading skeleton. Hypothesis: repeated refreshes feel frozen and the admin surface loses its table-specific context during the request.",
+      "fix": "Render the button with loading={loading} so its icon/label state communicates progress, and replace the nested generic Loading fallback with an admin table/metric skeleton that preserves the already-visible admin header and tabs. Keep the inline error notice and retry action."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/App.tsx:75-81; client/src/components/ErrorBoundary.tsx:11-50",
+      "issue": "Evidence: the single boundary around all providers, router, and routes collapses any render or lazy-chunk failure to a full-page message whose only recovery is window.location.reload(). Hypothesis: one malformed route view can discard the shell and all contextual navigation, and a cached chunk failure will repeat without a targeted retry/reset.",
+      "fix": "Keep the global boundary as a final safety net, but add a route-level error boundary around the protected outlet and public route groups with a contextual Try again action/reset key. For lazy imports, use a retryable dynamic-import wrapper or a resettable boundary; preserve the existing safe-work messaging and focusable recovery control."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/App.tsx:92-100,146-147; client/src/pages/Public.tsx:1860-1877",
+      "issue": "Evidence: the protected route group has no child catch-all, so an unknown /app/* URL falls through to the top-level * route and renders the public simple NotFound page outside AppShell. The /admin/* branch has its own redirect handling, but ordinary app deep links do not preserve workspace navigation/context.",
+      "fix": "Add an app-scoped catch-all inside the AppShell/RoleBoundary branch with a shell-aware not-found view and a link back to /app, or explicitly redirect invalid /app paths. Keep the public * fallback for genuinely public URLs."
+    },
+    {
+      "severity": "medium",
+      "location": "client/src/App.tsx:1,19-65,79-81; package.json:33,78-79",
+      "issue": "Evidence: GSAP and Framer Motion are installed, but App.tsx performs direct lazy-route swaps inside Suspense with no route-transition or entrance treatment. Existing CSS has restrained transitions and reduced-motion rules, but this module provides no 21st.dev-style route polish. Hypothesis: navigation between otherwise polished views may feel abrupt, although nested page animation cannot be ruled out from this module alone.",
+      "fix": "Add a small route-transition wrapper around the outlet (fade/translate or stagger only the first content layer) using the existing motion dependency or GSAP, scoped to route changes and disabled under prefers-reduced-motion. Avoid animating tables/numeric content or delaying usable controls."
+    }
+  ],
+  "report_path": "/home/ubuntu/kaayaka/docs/ui-audit/routing.json",
+  "summary": "Read-only audit of client/src/App.tsx and its shared shell/loading/token evidence. Routes covered include 10 public/auth/legal patterns, core app views, customers/calls/sequences/imports list-detail branches, campaigns/activity/onboarding, all seven settings sections, and admin overview/organisations/organisation detail/users/system branches. Highest-priority issues are the /terms privacy-content bug and the /app/imports/:id route rendering the list workflow. Medium issues cover route-aware loading/error recovery, invalid settings URLs, wide-screen left-grid drift, touch targets, admin numeric alignment/loading feedback, app-scoped not-found behavior, and missing route-level motion polish. This is a source audit only and does not claim production acceptance or browser validation."
+}

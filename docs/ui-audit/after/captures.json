@@ -1,0 +1,76 @@
+{
+  "phase": "after",
+  "generatedAt": "2026-12-03T14:00:06.766Z",
+  "results": [
+    {
+      "name": "dashboard",
+      "path": "/app",
+      "width": 1280,
+      "heading": "Good afternoon, CoolBreeze",
+      "file": "docs/ui-audit/after/dashboard-1280.png"
+    },
+    {
+      "name": "estimates",
+      "path": "/app/estimates",
+      "width": 1280,
+      "heading": "Your next jobs are already here",
+      "file": "docs/ui-audit/after/estimates-1280.png"
+    },
+    {
+      "name": "estimate-detail",
+      "path": "/app/estimates/est_1ae189f5e51641c9a588155c0c818b0b",
+      "width": 360,
+      "heading": "Acceptance scope test",
+      "file": "docs/ui-audit/after/estimate-detail-360.png"
+    },
+    {
+      "name": "inbox",
+      "path": "/app/inbox",
+      "width": 1280,
+      "heading": "Every conversation. One place.",
+      "file": "docs/ui-audit/after/inbox-1280.png"
+    },
+    {
+      "name": "schedule",
+      "path": "/app/schedule",
+      "width": 360,
+      "heading": "Good work starts with showing up",
+      "file": "docs/ui-audit/after/schedule-360.png"
+    },
+    {
+      "name": "customers",
+      "path": "/app/customers",
+      "width": 1280,
+      "heading": "Customers",
+      "file": "docs/ui-audit/after/customers-1280.png"
+    },
+    {
+      "name": "sequences",
+      "path": "/app/sequences",
+      "width": 1280,
+      "heading": "Sequences",
+      "file": "docs/ui-audit/after/sequences-1280.png"
+    },
+    {
+      "name": "imports",
+      "path": "/app/imports",
+      "width": 360,
+      "heading": "Imports",
+      "file": "docs/ui-audit/after/imports-360.png"
+    },
+    {
+      "name": "settings-business",
+      "path": "/app/settings/business",
+      "width": 1280,
+      "heading": "Settings",
+      "file": "docs/ui-audit/after/settings-business-1280.png"
+    },
+    {
+      "name": "login",
+      "path": "/login",
+      "width": 360,
+      "heading": "Get back to the work that matters.",
+      "file": "docs/ui-audit/after/login-360.png"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Kaayaka Revive \u2014 "
+    },
+    {
+      "path": "/login",
+      "title": "Kaayaka Revive \u2014 Login"
+    },
+    {
+      "path": "/signup",
+      "title": "Kaayaka Revive \u2014 Signup"
+    },
+    {
+      "path": "/forgot-password",
+      "title": "Kaayaka Revive \u2014 Forgot Password"
+    },
+    {
+      "path": "/reset-password/:token",
+      "title": "Kaayaka Revive \u2014 :Token"
+    },
+    {
+      "path": "/invite/:token",
+      "title": "Kaayaka Revive \u2014 :Token"
+    },
+    {
+      "path": "/q/:token",
+      "title": "Kaayaka Revive \u2014 :Token"
+    },
+    {
+      "path": "/unsubscribe/:token",
+      "title": "Kaayaka Revive \u2014 :Token"
+    },
+    {
+      "path": "/privacy",
+      "title": "Kaayaka Revive \u2014 Privacy"
+    },
+    {
+      "path": "/terms",
+      "title": "Kaayaka Revive \u2014 Terms"
+    },
+    {
+      "path": "/app",
+      "title": "Kaayaka Revive \u2014 App"
+    },
+    {
+      "path": "/app/onboarding",
+      "title": "Kaayaka Revive \u2014 Onboarding"
+    },
+    {
+      "path": "/app/estimates",
+      "title": "Kaayaka Revive \u2014 Estimates"
+    },
+    {
+      "path": "/app/estimates/:id",
+      "title": "Kaayaka Revive \u2014 :Id"
+    },
+    {
+      "path": "/app/inbox",
+      "title": "Kaayaka Revive \u2014 Inbox"
+    },
+    {
+      "path": "/app/inbox/:id",
+      "title": "Kaayaka Revive \u2014 :Id"
+    },
+    {
+      "path": "/app/calls",
+      "title": "Kaayaka Revive \u2014 Calls"
+    },
+    {
+      "path": "/app/calls/:id",
+      "title": "Kaayaka Revive \u2014 :Id"
+    },
+    {
+      "path": "/app/schedule",
+      "title": "Kaayaka Revive \u2014 Schedule"
+    },
+    {
+      "path": "/app/customers",
+      "title": "Kaayaka Revive \u2014 Customers"
+    },
+    {
+      "path": "/app/customers/:id",
+      "title": "Kaayaka Revive \u2014 :Id"
+    },
+    {
+      "path": "/app/sequences",
+      "title": "Kaayaka Revive \u2014 Sequences"
+    },
+    {
+      "path": "/app/sequences/:id",
+      "title": "Kaayaka Revive \u2014 :Id"
+    },
+    {
+      "path": "/app/campaigns",
+      "title": "Kaayaka Revive \u2014 Campaigns"
+    },
+    {
+      "path": "/app/imports",
+      "title": "Kaayaka Revive \u2014 Imports"
+    },
+    {
+      "path": "/app/imports/:id",
+      "title": "Kaayaka Revive \u2014 :Id"
+    },
+    {
+      "path": "/app/analytics",
+      "title": "Kaayaka Revive \u2014 Analytics"
+    },
+    {
+      "path": "/app/reports/recovered",
+      "title": "Kaayaka Revive \u2014 Recovered"
+    },
+    {
+      "path": "/app/activity",
+      "title": "Kaayaka Revive \u2014 Activity"
+    },
+    {
+      "path": "/app/settings/business",
+      "title": "Kaayaka Revive \u2014 Business"
+    },
+    {
+      "path": "/app/settings/sending",
+      "title": "Kaayaka Revive \u2014 Sending"
+    },
+    {
+      "path": "/app/settings/attribution",
+      "title": "Kaayaka Revive \u2014 Attribution"
+    },
+    {
+      "path": "/app/settings/connectors",
+      "title": "Kaayaka Revive \u2014 Connectors"
+    },
+    {
+      "path": "/app/settings/team",
+      "title": "Kaayaka Revive \u2014 Team"
+    },
+    {
+      "path": "/app/settings/account",
+      "title": "Kaayaka Revive \u2014 Account"
+    },
+    {
+      "path": "/app/settings/data",
+      "title": "Kaayaka Revive \u2014 Data"
+    },
+    {
+      "path": "/admin",
+      "title": "Kaayaka Revive \u2014 Admin"
+    },
+    {
+      "path": "/admin/organizations",
+      "title": "Kaayaka Revive \u2014 Organizations"
+    },
+    {
+      "path": "/admin/organizations/:id",
+      "title": "Kaayaka Revive \u2014 :Id"
+    },
+    {
+      "path": "/admin/users",
+      "title": "Kaayaka Revive \u2014 Users"
+    },
+    {
+      "path": "/admin/system",
+      "title": "Kaayaka Revive \u2014 System"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-03",
+  "scope": "Only deterministic org_coolbreeze/org_suryakiran/org_mane estimate IDs matching org_<demo>_e_<integer> with won_at later than NOW()",
+  "futureHistoricalWinsBefore": 27,
+  "futureHistoricalWinsAfter": 0,
+  "repair": "Recomputed created_at, sent_at, last_touch_at, won_at and matching created/won timeline dates; aligned existing attribution decided_at. No full reset, estimate deletion, or browser/import fixture removal.",
+  "regression": "server/demoChronology.test.ts checks all 500 lifecycles at midnight, year rollover and leap-year boundaries",
+  "notClaimed": "Complete seeded sending, opt-out, Sunday, travel-buffer or attribution invariant certification"
+}

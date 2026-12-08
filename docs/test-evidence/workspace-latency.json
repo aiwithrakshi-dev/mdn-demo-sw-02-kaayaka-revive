@@ -1,0 +1,22 @@
+{
+  "measuredAt": "2026-12-03T12:18:59.494Z",
+  "scope": "Local development authenticated workspace API, three sequential samples; not a deployed benchmark",
+  "targetMs": 300,
+  "samples": [
+    {
+      "status": 200,
+      "durationMs": 3672,
+      "bytes": 789177
+    },
+    {
+      "status": 200,
+      "durationMs": 3179,
+      "bytes": 789365
+    },
+    {
+      "status": 200,
+      "durationMs": 3204,
+      "bytes": 789553
+    }
+  ]
+}

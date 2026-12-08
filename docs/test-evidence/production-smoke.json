@@ -1,0 +1,17 @@
+{
+  "scope": "Local exact production bundle, not deployed acceptance",
+  "results": {
+    "health": {
+      "status": 200,
+      "hasPublicBody": null
+    },
+    "landing": {
+      "status": 200,
+      "hasPublicBody": true
+    },
+    "missing": {
+      "status": 404,
+      "hasPublicBody": null
+    }
+  }
+}

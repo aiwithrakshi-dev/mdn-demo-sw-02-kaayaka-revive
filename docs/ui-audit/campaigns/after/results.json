@@ -1,0 +1,1332 @@
+{
+  "generatedAt": "2026-12-03T14:24:25.343Z",
+  "phase": "after",
+  "sourceCheckpoint": "Campaigns working tree after repair",
+  "fixtureBoundary": "Same saved fictional workspace snapshot in isolated browser contexts; API mutations intercepted or blocked, no campaign launched or database reset.",
+  "views": 48,
+  "failed": 0,
+  "results": [
+    {
+      "dataset": "seeded",
+      "width": 360,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-360-light.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 360,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-360-dark.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 600,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-600-light.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 768,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-768-light.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 768,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-768-dark.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 600,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-600-dark.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 900,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-900-dark.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 900,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-900-light.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 1024,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-1024-light.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 1024,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-1024-dark.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 1280,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-1280-dark.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 1280,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-1280-light.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 1440,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-1440-light.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 1920,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-1920-light.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 1440,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-1440-dark.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 360,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-360-light.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 360,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-360-dark.png"
+    },
+    {
+      "dataset": "seeded",
+      "width": 1920,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "seeded-1920-dark.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 600,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-600-light.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 600,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-600-dark.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 768,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-768-light.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 768,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-768-dark.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 900,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-900-light.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 900,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-900-dark.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 1024,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-1024-light.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 1024,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-1024-dark.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 1280,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-1280-light.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 1280,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-1280-dark.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 1440,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-1440-light.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 1440,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-1440-dark.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 1920,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-1920-light.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 360,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-360-light.png"
+    },
+    {
+      "dataset": "empty",
+      "width": 1920,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "empty-1920-dark.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 360,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-360-dark.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 600,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-600-light.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 600,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-600-dark.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 768,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-768-light.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 900,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-900-light.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 768,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Audience preview",
+          "inset": 16,
+          "expected": 16
+        },
+        {
+          "title": "Campaign results",
+          "inset": 16,
+          "expected": 16
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-768-dark.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 900,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-900-dark.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 1024,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-1024-light.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 1024,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-1024-dark.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 1280,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-1280-light.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 1280,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-1280-dark.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 1440,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-1440-light.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 1440,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-1440-dark.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 1920,
+      "theme": "light",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-1920-light.png"
+    },
+    {
+      "dataset": "worst",
+      "width": 1920,
+      "theme": "dark",
+      "errors": [],
+      "faults": [],
+      "bodyInsets": [
+        {
+          "title": "Build a campaign",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Audience preview",
+          "inset": 20,
+          "expected": 20
+        },
+        {
+          "title": "Campaign results",
+          "inset": 20,
+          "expected": 20
+        }
+      ],
+      "radioCount": 3,
+      "violations": [],
+      "screenshot": "worst-1920-dark.png"
+    }
+  ],
+  "interactions": [
+    {
+      "name": "Keyboard audience selection and visible focus",
+      "passed": true
+    },
+    {
+      "name": "Human-readable sequence names and complete labels",
+      "passed": true
+    },
+    {
+      "name": "Launch pending, duplicate guard and retained inline error",
+      "passed": true
+    },
+    {
+      "name": "Empty Campaigns prevents launch and offers recovery",
+      "passed": true
+    },
+    {
+      "name": "Real pending query exposes a content skeleton",
+      "passed": true
+    },
+    {
+      "name": "Fetch error recovers through Try again",
+      "passed": true
+    }
+  ]
+}

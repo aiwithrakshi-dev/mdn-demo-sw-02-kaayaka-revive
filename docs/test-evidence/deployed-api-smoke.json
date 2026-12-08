@@ -1,0 +1,20 @@
+{
+  "origin": "https://kaayaka-9hzm3tet.manus.space",
+  "publishedVersion": "608e605d70e5e1d0c5401d3065b9a6c84de70ad0",
+  "result": "BLOCKED_BY_PRIVATE_GATEWAY",
+  "scope": "Targeted external API attempt only; no Private page gate bypass; no claim that these 401s prove application authentication",
+  "results": {
+    "health": 401,
+    "anonymousWorkspace": 401,
+    "anonymousAdmin": 401,
+    "ownerLogin": 401
+  },
+  "nextStep": "Use an authorized Manus browser context, or choose Change visibility \u2192 Public on the publish result card, then run full deployed acceptance. No API paths were exposed or protection changed.",
+  "apiProtectionReadback": {
+    "protectPrivateApi": true,
+    "visibility": "owner",
+    "isPublished": true,
+    "publicPaths": []
+  },
+  "interpretation": "Manus private API protection blocks this unauthenticated external context before app login; the 401s do not test application credentials or application RBAC."
+}

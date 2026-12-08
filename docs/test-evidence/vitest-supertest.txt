@@ -1,0 +1,113 @@
+
+> kaayaka@1.0.0 test /home/ubuntu/kaayaka
+> vitest run
+
+
+ RUN  v2.1.9 /home/ubuntu/kaayaka
+
+ ✓ server/recoveryService.test.ts (2 tests) 39ms
+ ✓ shared/recoveryEngine.test.ts (14 tests) 185ms
+stdout | server/platform.test.ts
+[OAuth] Initialized with baseURL: https://api.manus.ai
+
+ ✓ server/visitService.test.ts (3 tests) 8ms
+stderr | server/platform.test.ts > current platform integration > binds signed app sessions to this project and accepts an empty display name
+[Auth] Session payload missing required fields
+
+ ✓ server/platform.test.ts (7 tests) 32ms
+ ✓ server/importService.test.ts (4 tests) 13ms
+ ✓ server/auth.logout.test.ts (1 test) 6ms
+ ✓ server/config.test.ts (3 tests) 34ms
+{"level":30,"time":1796301378426,"pid":63915,"hostname":"c3ead6209f82","requestId":"6ea90552-eba7-4551-a3d4-222b506ef874","method":"GET","path":"/api/health","status":200,"durationMs":5,"msg":"request completed"}
+ ✓ server/legacyIndexesMigration.test.ts (3 tests) 7ms
+{"level":30,"time":1796301378445,"pid":63915,"hostname":"c3ead6209f82","requestId":"b8263dc5-b7e0-4320-bfd1-02fb6dbf1e97","method":"GET","path":"/api/v1/workspace","status":401,"durationMs":1,"msg":"request completed"}
+{"level":30,"time":1796301378449,"pid":64032,"hostname":"c3ead6209f82","requestId":"test-request-42","method":"GET","path":"/api/health","status":200,"durationMs":6,"msg":"request completed"}
+{"level":30,"time":1796301378478,"pid":64032,"hostname":"c3ead6209f82","requestId":"af244b2e-2815-4d33-9841-c8d032a394af","method":"POST","path":"/api/v1/auth/login","status":403,"durationMs":11,"msg":"request completed"}
+{"level":30,"time":1796301378512,"pid":63915,"hostname":"c3ead6209f82","requestId":"58351435-e46d-4281-916d-99e2b11c9de0","method":"POST","path":"/api/v1/auth/login","status":403,"durationMs":27,"msg":"request completed"}
+ ✓ server/backend-hardening.test.ts (4 tests) 142ms
+ ✓ server/demoChronology.test.ts (1 test) 180ms
+ ✓ server/attributionMigration.test.ts (1 test) 3ms
+{"level":30,"time":1796301382113,"pid":63915,"hostname":"c3ead6209f82","requestId":"01c71af6-b344-4343-a55d-7914eb261515","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":3561,"msg":"request completed"}
+{"level":30,"time":1796301384362,"pid":63915,"hostname":"c3ead6209f82","requestId":"e2fee7da-1604-41c7-8fe4-f07778aa3336","method":"GET","path":"/api/v1/auth/me","status":200,"durationMs":2236,"msg":"request completed"}
+{"level":30,"time":1796301385287,"pid":63915,"hostname":"c3ead6209f82","requestId":"e284db17-c2de-425c-aebf-96f2c9d859f4","method":"POST","path":"/api/v1/auth/logout","status":200,"durationMs":922,"msg":"request completed"}
+{"level":30,"time":1796301386824,"pid":63915,"hostname":"c3ead6209f82","requestId":"a7833b31-02c1-4fd4-b216-a002d66a355c","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1534,"msg":"request completed"}
+{"level":30,"time":1796301387731,"pid":63915,"hostname":"c3ead6209f82","requestId":"61461e26-113a-4085-9e5b-da2050f06378","method":"GET","path":"/api/v1/auth/me","status":200,"durationMs":903,"msg":"request completed"}
+{"level":30,"time":1796301388426,"pid":63915,"hostname":"c3ead6209f82","requestId":"307d4450-d55d-4afa-ba91-43f077b8a760","method":"POST","path":"/api/v1/auth/logout","status":200,"durationMs":690,"msg":"request completed"}
+{"level":30,"time":1796301389985,"pid":63915,"hostname":"c3ead6209f82","requestId":"3ddbfcf0-6bb5-4a0f-8276-039fe24e5a0e","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1554,"msg":"request completed"}
+{"level":30,"time":1796301390917,"pid":63915,"hostname":"c3ead6209f82","requestId":"126c5248-5cd6-43b0-88c0-31bc50174acf","method":"GET","path":"/api/v1/auth/me","status":200,"durationMs":929,"msg":"request completed"}
+{"level":30,"time":1796301391606,"pid":63915,"hostname":"c3ead6209f82","requestId":"74712c34-c63b-489f-9739-28215bf4676e","method":"POST","path":"/api/v1/auth/logout","status":200,"durationMs":687,"msg":"request completed"}
+{"level":30,"time":1796301393146,"pid":63915,"hostname":"c3ead6209f82","requestId":"7ff0f50d-bbfc-4839-bf7a-ae6c5c8ce000","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1537,"msg":"request completed"}
+{"level":30,"time":1796301394076,"pid":63915,"hostname":"c3ead6209f82","requestId":"1f9a641e-f5c3-4fd0-893d-d92b97862c4a","method":"GET","path":"/api/v1/auth/me","status":200,"durationMs":927,"msg":"request completed"}
+{"level":30,"time":1796301394789,"pid":63915,"hostname":"c3ead6209f82","requestId":"bca42b62-fd9b-4c34-905e-a9ff5f3dcf0a","method":"POST","path":"/api/v1/auth/logout","status":200,"durationMs":711,"msg":"request completed"}
+{"level":30,"time":1796301396362,"pid":63915,"hostname":"c3ead6209f82","requestId":"79eadf78-5a2e-4bc9-ab06-f593ecadc37a","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1570,"msg":"request completed"}
+{"level":30,"time":1796301397269,"pid":63915,"hostname":"c3ead6209f82","requestId":"a3a96487-f910-4917-91e5-a97545f8db16","method":"GET","path":"/api/v1/auth/me","status":200,"durationMs":905,"msg":"request completed"}
+{"level":30,"time":1796301398010,"pid":63915,"hostname":"c3ead6209f82","requestId":"e423e695-24e0-4fdc-b08a-7cd39478f661","method":"POST","path":"/api/v1/auth/logout","status":200,"durationMs":739,"msg":"request completed"}
+{"level":30,"time":1796301399563,"pid":63915,"hostname":"c3ead6209f82","requestId":"bd834cf7-a13b-468b-a6fe-41662fff3133","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1551,"msg":"request completed"}
+{"level":30,"time":1796301400479,"pid":63915,"hostname":"c3ead6209f82","requestId":"930aefb9-2f8a-47db-b664-2af308e2f27a","method":"GET","path":"/api/v1/auth/me","status":200,"durationMs":913,"msg":"request completed"}
+{"level":30,"time":1796301401186,"pid":63915,"hostname":"c3ead6209f82","requestId":"827db743-da3d-48c1-85b8-8ca3bd047e82","method":"POST","path":"/api/v1/auth/logout","status":200,"durationMs":705,"msg":"request completed"}
+{"level":30,"time":1796301402724,"pid":63915,"hostname":"c3ead6209f82","requestId":"39daaaea-9841-4b8f-94c0-994cc9b99cd9","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1535,"msg":"request completed"}
+{"level":30,"time":1796301403646,"pid":63915,"hostname":"c3ead6209f82","requestId":"cfef4f91-95e5-4624-8709-84265e7c8f89","method":"GET","path":"/api/v1/auth/me","status":200,"durationMs":919,"msg":"request completed"}
+{"level":30,"time":1796301404335,"pid":63915,"hostname":"c3ead6209f82","requestId":"d5edd621-737b-47af-a926-569a1d486e27","method":"POST","path":"/api/v1/auth/logout","status":200,"durationMs":686,"msg":"request completed"}
+{"level":30,"time":1796301405869,"pid":63915,"hostname":"c3ead6209f82","requestId":"5aef275a-165d-4f94-8fe9-0d06765b375e","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1532,"msg":"request completed"}
+{"level":30,"time":1796301406773,"pid":63915,"hostname":"c3ead6209f82","requestId":"5e9b26fc-a0ca-449e-9dc4-000650426c4b","method":"GET","path":"/api/v1/auth/me","status":200,"durationMs":902,"msg":"request completed"}
+{"level":30,"time":1796301407464,"pid":63915,"hostname":"c3ead6209f82","requestId":"9bbc8617-b3bb-4f4e-8d4f-37c394ed064f","method":"POST","path":"/api/v1/auth/logout","status":200,"durationMs":688,"msg":"request completed"}
+{"level":30,"time":1796301409016,"pid":63915,"hostname":"c3ead6209f82","requestId":"daa900da-1524-456d-9c9a-833c907c8720","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1547,"msg":"request completed"}
+{"level":30,"time":1796301410556,"pid":63915,"hostname":"c3ead6209f82","requestId":"51bc3692-7384-4bed-bd2c-4915c798d61f","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1537,"msg":"request completed"}
+{"level":30,"time":1796301413558,"pid":63915,"hostname":"c3ead6209f82","requestId":"beebfd82-a103-4f7e-8298-3058f9962003","method":"GET","path":"/api/v1/workspace","status":200,"durationMs":2998,"msg":"request completed"}
+{"level":30,"time":1796301416806,"pid":63915,"hostname":"c3ead6209f82","requestId":"002bf017-ca0d-4755-89b6-ada42eed0421","method":"GET","path":"/api/v1/workspace","status":200,"durationMs":3235,"msg":"request completed"}
+{"level":30,"time":1796301418726,"pid":63915,"hostname":"c3ead6209f82","requestId":"61c15d27-2294-442a-85a7-d52ca757b354","method":"PATCH","path":"/api/v1/estimates/est_672a458e08144395bad0de05c29a919b","status":404,"durationMs":1910,"msg":"request completed"}
+{"level":30,"time":1796301419466,"pid":63915,"hostname":"c3ead6209f82","requestId":"d7c2c60d-463f-44fe-ad61-8271cb55cfbc","method":"POST","path":"/api/v1/sequences","status":403,"durationMs":737,"msg":"request completed"}
+{"level":30,"time":1796301420641,"pid":63915,"hostname":"c3ead6209f82","requestId":"4c92e2c5-579d-4bfc-a5d8-791ef81852a2","method":"POST","path":"/api/v1/auth/switch-organization","status":404,"durationMs":1173,"msg":"request completed"}
+{"level":30,"time":1796301422923,"pid":63915,"hostname":"c3ead6209f82","requestId":"6335f7d5-a619-400d-a725-87206b96d98c","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":2280,"msg":"request completed"}
+{"level":30,"time":1796301424114,"pid":63915,"hostname":"c3ead6209f82","requestId":"a8c86dcb-dfeb-49d1-8396-808c6b36c0ca","method":"GET","path":"/api/v1/workspace","status":403,"durationMs":1188,"msg":"request completed"}
+{"level":30,"time":1796301425734,"pid":63915,"hostname":"c3ead6209f82","requestId":"e166666a-f3c7-48ac-bc49-8b1b0b77f907","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1614,"msg":"request completed"}
+{"level":30,"time":1796301428333,"pid":63915,"hostname":"c3ead6209f82","requestId":"fb0a937e-e706-4c31-9904-8e41a63a4ba7","method":"GET","path":"/api/v1/workspace","status":200,"durationMs":2597,"msg":"request completed"}
+{"level":30,"time":1796301430675,"pid":63915,"hostname":"c3ead6209f82","requestId":"15c89ea3-8087-42fd-a6c6-d9d3a6a16dee","method":"POST","path":"/api/v1/estimates/est_672a458e08144395bad0de05c29a919b/public-link","status":200,"durationMs":2320,"msg":"request completed"}
+{"level":30,"time":1796301433318,"pid":63915,"hostname":"c3ead6209f82","requestId":"e40d8214-04ac-48ea-bf1d-91a80a23e2ec","method":"GET","path":"/api/v1/public/estimates/[redacted]","status":200,"durationMs":2641,"msg":"request completed"}
+{"level":30,"time":1796301433322,"pid":63915,"hostname":"c3ead6209f82","requestId":"95416cef-3ec4-4623-bcc2-22467ee8efb9","method":"GET","path":"/api/v1/public/estimates/[redacted]","status":404,"durationMs":1,"msg":"request completed"}
+{"level":30,"time":1796301433780,"pid":63915,"hostname":"c3ead6209f82","requestId":"a9e54168-d696-4d65-8f5d-edfcad6d7ac6","method":"POST","path":"/api/v1/auth/accept-invitation","status":400,"durationMs":456,"msg":"request completed"}
+{"level":30,"time":1796301438909,"pid":63915,"hostname":"c3ead6209f82","requestId":"e2cfa974-ca15-43c3-866d-f3af38a0aa94","method":"POST","path":"/api/v1/auth/signup","status":201,"durationMs":5124,"msg":"request completed"}
+{"level":30,"time":1796301439841,"pid":63915,"hostname":"c3ead6209f82","requestId":"48ce8e87-338c-4498-b1f2-13f708c8143d","method":"POST","path":"/api/v1/auth/forgot-password","status":200,"durationMs":929,"msg":"request completed"}
+{"level":30,"time":1796301441646,"pid":63915,"hostname":"c3ead6209f82","requestId":"87a02a48-eebc-4864-a56c-016d73dd859d","method":"POST","path":"/api/v1/auth/login","status":401,"durationMs":1803,"msg":"request completed"}
+{"level":30,"time":1796301443021,"pid":63915,"hostname":"c3ead6209f82","requestId":"2051d73d-d7f8-4368-830e-48f437461b1d","method":"POST","path":"/api/v1/auth/login","status":401,"durationMs":1373,"msg":"request completed"}
+{"level":30,"time":1796301444383,"pid":63915,"hostname":"c3ead6209f82","requestId":"086b8c02-0f28-4444-9948-45c01b60ff95","method":"POST","path":"/api/v1/auth/login","status":401,"durationMs":1359,"msg":"request completed"}
+{"level":30,"time":1796301445745,"pid":63915,"hostname":"c3ead6209f82","requestId":"460d742a-c963-4a89-a508-5debae140b7d","method":"POST","path":"/api/v1/auth/login","status":401,"durationMs":1360,"msg":"request completed"}
+{"level":30,"time":1796301447111,"pid":63915,"hostname":"c3ead6209f82","requestId":"a9e03d83-cf19-4601-b9e3-3c6ed70ca327","method":"POST","path":"/api/v1/auth/login","status":429,"durationMs":1364,"msg":"request completed"}
+{"level":30,"time":1796301447809,"pid":63915,"hostname":"c3ead6209f82","requestId":"82e6f752-5fa9-489a-ada7-d49bf969834f","method":"POST","path":"/api/v1/auth/login","status":429,"durationMs":696,"msg":"request completed"}
+{"level":30,"time":1796301449637,"pid":63915,"hostname":"c3ead6209f82","requestId":"7b557439-b2b9-42dc-879f-027e9dda5f52","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1820,"msg":"request completed"}
+{"level":30,"time":1796301451029,"pid":63915,"hostname":"c3ead6209f82","requestId":"2eb221fb-bebc-4fe5-afd3-54e6a63787a8","method":"POST","path":"/api/v1/team/invite","status":403,"durationMs":1389,"msg":"request completed"}
+{"level":30,"time":1796301454599,"pid":63915,"hostname":"c3ead6209f82","requestId":"83ed6726-cc5e-4631-ae0e-8fdc147f94ff","method":"POST","path":"/api/v1/auth/signup","status":201,"durationMs":3564,"msg":"request completed"}
+{"level":30,"time":1796301456170,"pid":63915,"hostname":"c3ead6209f82","requestId":"bf792328-0c14-437d-bdfa-07dc15392ffc","method":"POST","path":"/api/v1/auth/login","status":401,"durationMs":1567,"msg":"request completed"}
+{"level":30,"time":1796301457290,"pid":63915,"hostname":"c3ead6209f82","requestId":"3aa6be9d-733c-479a-b827-09bb50b1a89f","method":"POST","path":"/api/v1/auth/login","status":401,"durationMs":2686,"msg":"request completed"}
+{"level":30,"time":1796301458184,"pid":63915,"hostname":"c3ead6209f82","requestId":"fcb8f66e-5064-41e9-83de-ea0bba24dc06","method":"POST","path":"/api/v1/auth/login","status":401,"durationMs":3577,"msg":"request completed"}
+{"level":30,"time":1796301459515,"pid":63915,"hostname":"c3ead6209f82","requestId":"6817ce3b-967d-4801-9364-874943a214a2","method":"POST","path":"/api/v1/auth/login","status":401,"durationMs":4910,"msg":"request completed"}
+{"level":30,"time":1796301460416,"pid":63915,"hostname":"c3ead6209f82","requestId":"998f7383-9f7e-4e13-b5ef-5ad2544fcbab","method":"POST","path":"/api/v1/auth/login","status":429,"durationMs":5810,"msg":"request completed"}
+{"level":30,"time":1796301461095,"pid":63915,"hostname":"c3ead6209f82","requestId":"af3ea6a1-0371-4360-babb-a67dd3bc4a91","method":"POST","path":"/api/v1/auth/login","status":429,"durationMs":675,"msg":"request completed"}
+{"level":30,"time":1796301466074,"pid":63915,"hostname":"c3ead6209f82","requestId":"ee912fb2-451a-4f42-9d89-dbce7d81ef2c","method":"POST","path":"/api/v1/auth/signup","status":201,"durationMs":4972,"msg":"request completed"}
+{"level":30,"time":1796301467886,"pid":63915,"hostname":"c3ead6209f82","requestId":"4f587fd4-28a8-4461-860c-c1aeb1341699","method":"GET","path":"/api/v1/auth/me","status":200,"durationMs":1810,"msg":"request completed"}
+{"level":30,"time":1796301471210,"pid":63915,"hostname":"c3ead6209f82","requestId":"4495b8b5-2fb0-41d5-b350-48f7140b417a","method":"POST","path":"/api/v1/auth/reset-password","status":200,"durationMs":2649,"msg":"request completed"}
+{"level":30,"time":1796301471434,"pid":63915,"hostname":"c3ead6209f82","requestId":"751c6f23-3d18-47cf-b9b1-0e7bb0ab8df8","method":"GET","path":"/api/v1/auth/me","status":401,"durationMs":222,"msg":"request completed"}
+{"level":30,"time":1796301472540,"pid":63915,"hostname":"c3ead6209f82","requestId":"a554341f-5535-4c4c-82f4-a244c32a4066","method":"POST","path":"/api/v1/auth/reset-password","status":400,"durationMs":1104,"msg":"request completed"}
+{"level":30,"time":1796301474312,"pid":63915,"hostname":"c3ead6209f82","requestId":"7f152e03-f21e-4b4a-84bf-0d83a943b377","method":"POST","path":"/api/v1/auth/login","status":200,"durationMs":1766,"msg":"request completed"}
+{"level":30,"time":1796301475940,"pid":63915,"hostname":"c3ead6209f82","requestId":"0a7bb0ea-018f-4cce-9926-50d87fe05a7a","method":"POST","path":"/api/v1/connectors/jobber","status":200,"durationMs":1626,"msg":"request completed"}
+{"level":30,"time":1796301480020,"pid":63915,"hostname":"c3ead6209f82","requestId":"e5fdbfef-17b6-4a53-a493-f5808298e8ae","method":"POST","path":"/api/v1/connectors/jobber","status":200,"durationMs":4078,"msg":"request completed"}
+{"level":30,"time":1796301482971,"pid":63915,"hostname":"c3ead6209f82","requestId":"d97c1840-7bd4-4569-8da4-fb13e32439b8","method":"POST","path":"/api/v1/connectors/jobber","status":200,"durationMs":2949,"msg":"request completed"}
+{"level":30,"time":1796301483661,"pid":63915,"hostname":"c3ead6209f82","requestId":"c023b89f-ec8a-4c63-88ba-45cc11b9bc94","method":"POST","path":"/api/v1/connectors/invalid_key","status":400,"durationMs":687,"msg":"request completed"}
+{"level":30,"time":1796301484800,"pid":63915,"hostname":"c3ead6209f82","requestId":"9e1319a1-a8c4-402f-92ff-2f03ca523312","method":"POST","path":"/api/v1/connectors/jobber","status":200,"durationMs":1137,"msg":"request completed"}
+{"level":30,"time":1796301485714,"pid":63915,"hostname":"c3ead6209f82","requestId":"3722213b-c81b-40fa-a10e-7bccb9dc6d7a","method":"POST","path":"/api/v1/connectors/jobber","status":409,"durationMs":912,"msg":"request completed"}
+{"level":30,"time":1796301486872,"pid":63915,"hostname":"c3ead6209f82","requestId":"09fef913-f9a0-4638-bd30-005a9b93b9ef","method":"POST","path":"/api/v1/connectors/jobber","status":200,"durationMs":1156,"msg":"request completed"}
+ ✓ server/product-api.test.ts (9 tests) 108504ms
+   ✓ Product API integration — fictional seeded database > allows all eight advertised demo accounts and reports their own identities 28951ms
+   ✓ Product API integration — fictional seeded database > scopes owner and rep reads, blocks another tenant ID, and denies rep/admin management mutations 16651ms
+   ✓ Product API integration — fictional seeded database > serves an active public quote without a session but rejects invalid tokens and forged invitation payloads 9666ms
+   ✓ Product API integration — fictional seeded database > does not disclose reset links for real workspaces and locks repeated wrong passwords 14029ms
+   ✓ Product API integration — fictional seeded database > prevents sales managers from inviting owners 3219ms
+   ✓ Product API integration — fictional seeded database > serializes concurrent password failures 10066ms
+   ✓ Product API integration — fictional seeded database > consumes reset tokens once and invalidates existing sessions 11445ms
+   ✓ Product API integration — fictional seeded database > imports actual fictional connector rows and makes repeat sync duplicate-safe 14331ms
+
+ Test Files  12 passed (12)
+      Tests  52 passed (52)
+   Start at  12:36:15
+   Duration  111.47s (transform 1.47s, setup 0ms, collect 10.36s, tests 109.15s, environment 3ms, prepare 1.28s)
+

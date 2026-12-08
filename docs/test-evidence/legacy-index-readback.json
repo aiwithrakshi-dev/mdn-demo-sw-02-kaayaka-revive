@@ -1,0 +1,478 @@
+{
+  "date": "2026-12-03T12:20:12.267Z",
+  "indexes": [
+    {
+      "tableName": "kr_activity",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_activity",
+      "indexName": "kr_activity_org",
+      "nonUnique": "1",
+      "columnsList": "org_id,created_at"
+    },
+    {
+      "tableName": "kr_calls",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_calls",
+      "indexName": "kr_calls_org",
+      "nonUnique": "1",
+      "columnsList": "org_id,created_at"
+    },
+    {
+      "tableName": "kr_campaigns",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_connectors",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_connectors",
+      "indexName": "kr_connector_unique",
+      "nonUnique": "0",
+      "columnsList": "org_id,connector_key"
+    },
+    {
+      "tableName": "kr_conversations",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_conversations",
+      "indexName": "kr_conversation_org",
+      "nonUnique": "1",
+      "columnsList": "org_id,updated_at"
+    },
+    {
+      "tableName": "kr_crew",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_crew",
+      "indexName": "kr_crew_org",
+      "nonUnique": "1",
+      "columnsList": "org_id"
+    },
+    {
+      "tableName": "kr_customers",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_customers",
+      "indexName": "kr_customer_phone",
+      "nonUnique": "0",
+      "columnsList": "org_id,phone"
+    },
+    {
+      "tableName": "kr_customers",
+      "indexName": "kr_customer_org_name",
+      "nonUnique": "1",
+      "columnsList": "org_id,name"
+    },
+    {
+      "tableName": "kr_estimates",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_estimates",
+      "indexName": "kr_estimate_number",
+      "nonUnique": "0",
+      "columnsList": "org_id,number"
+    },
+    {
+      "tableName": "kr_estimates",
+      "indexName": "kr_estimate_token",
+      "nonUnique": "0",
+      "columnsList": "public_token_hash"
+    },
+    {
+      "tableName": "kr_estimates",
+      "indexName": "kr_estimate_org_status",
+      "nonUnique": "1",
+      "columnsList": "org_id,status"
+    },
+    {
+      "tableName": "kr_estimates",
+      "indexName": "kr_estimate_owner",
+      "nonUnique": "1",
+      "columnsList": "org_id,owner_id"
+    },
+    {
+      "tableName": "kr_imports",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_imports",
+      "indexName": "kr_import_org",
+      "nonUnique": "1",
+      "columnsList": "org_id,created_at"
+    },
+    {
+      "tableName": "kr_memberships",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_memberships",
+      "indexName": "kr_membership_unique",
+      "nonUnique": "0",
+      "columnsList": "org_id,user_id"
+    },
+    {
+      "tableName": "kr_memberships",
+      "indexName": "kr_membership_user",
+      "nonUnique": "1",
+      "columnsList": "user_id"
+    },
+    {
+      "tableName": "kr_messages",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_messages",
+      "indexName": "kr_messages_conversation",
+      "nonUnique": "1",
+      "columnsList": "conversation_id,created_at"
+    },
+    {
+      "tableName": "kr_messages",
+      "indexName": "kr_messages_org",
+      "nonUnique": "1",
+      "columnsList": "org_id"
+    },
+    {
+      "tableName": "kr_notifications",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_notifications",
+      "indexName": "kr_notification_user",
+      "nonUnique": "1",
+      "columnsList": "org_id,user_id,read_at"
+    },
+    {
+      "tableName": "kr_organizations",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_organizations",
+      "indexName": "kr_organizations_slug_unique",
+      "nonUnique": "0",
+      "columnsList": "slug"
+    },
+    {
+      "tableName": "kr_outbox",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_outbox",
+      "indexName": "kr_outbox_org",
+      "nonUnique": "1",
+      "columnsList": "org_id,created_at"
+    },
+    {
+      "tableName": "kr_password_reset_tokens",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_password_reset_tokens",
+      "indexName": "kr_password_reset_tokens_token_hash_unique",
+      "nonUnique": "0",
+      "columnsList": "token_hash"
+    },
+    {
+      "tableName": "kr_sequences",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_sequences",
+      "indexName": "kr_sequence_org",
+      "nonUnique": "1",
+      "columnsList": "org_id"
+    },
+    {
+      "tableName": "kr_sessions",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_sessions",
+      "indexName": "kr_sessions_token_hash_unique",
+      "nonUnique": "0",
+      "columnsList": "token_hash"
+    },
+    {
+      "tableName": "kr_sessions",
+      "indexName": "kr_session_user",
+      "nonUnique": "1",
+      "columnsList": "user_id"
+    },
+    {
+      "tableName": "kr_settings",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_settings",
+      "indexName": "kr_settings_unique",
+      "nonUnique": "0",
+      "columnsList": "org_id,section"
+    },
+    {
+      "tableName": "kr_users",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_users",
+      "indexName": "kr_users_email_unique",
+      "nonUnique": "0",
+      "columnsList": "email"
+    },
+    {
+      "tableName": "kr_visits",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_visits",
+      "indexName": "kr_visit_crew_time",
+      "nonUnique": "1",
+      "columnsList": "org_id,crew_id,starts_at"
+    },
+    {
+      "tableName": "kr_visits",
+      "indexName": "kr_visit_estimate",
+      "nonUnique": "1",
+      "columnsList": "org_id,estimate_id"
+    },
+    {
+      "tableName": "kr_invitations",
+      "indexName": "kr_invitation_org",
+      "nonUnique": "1",
+      "columnsList": "org_id,email"
+    },
+    {
+      "tableName": "kr_invitations",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_invitations",
+      "indexName": "token_hash",
+      "nonUnique": "0",
+      "columnsList": "token_hash"
+    },
+    {
+      "tableName": "kr_enrollments",
+      "indexName": "kr_enrollment_unique",
+      "nonUnique": "0",
+      "columnsList": "org_id,estimate_id,sequence_id"
+    },
+    {
+      "tableName": "kr_enrollments",
+      "indexName": "kr_enrollment_due",
+      "nonUnique": "1",
+      "columnsList": "status,next_run_at"
+    },
+    {
+      "tableName": "kr_enrollments",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_touches",
+      "indexName": "kr_touch_customer",
+      "nonUnique": "1",
+      "columnsList": "org_id,customer_id,sent_at"
+    },
+    {
+      "tableName": "kr_touches",
+      "indexName": "kr_touch_estimate",
+      "nonUnique": "1",
+      "columnsList": "org_id,estimate_id,sent_at"
+    },
+    {
+      "tableName": "kr_touches",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_touches",
+      "indexName": "outbox_id",
+      "nonUnique": "0",
+      "columnsList": "outbox_id"
+    },
+    {
+      "tableName": "kr_engagements",
+      "indexName": "kr_engagement_estimate",
+      "nonUnique": "1",
+      "columnsList": "org_id,estimate_id,occurred_at"
+    },
+    {
+      "tableName": "kr_engagements",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_tasks",
+      "indexName": "kr_task_org",
+      "nonUnique": "1",
+      "columnsList": "org_id,status"
+    },
+    {
+      "tableName": "kr_tasks",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_public_links",
+      "indexName": "kr_public_link_estimate",
+      "nonUnique": "1",
+      "columnsList": "org_id,estimate_id"
+    },
+    {
+      "tableName": "kr_public_links",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "token_hash"
+    },
+    {
+      "tableName": "kr_job_runs",
+      "indexName": "kr_job_org",
+      "nonUnique": "1",
+      "columnsList": "org_id,started_at"
+    },
+    {
+      "tableName": "kr_job_runs",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_audit_logs",
+      "indexName": "kr_audit_org",
+      "nonUnique": "1",
+      "columnsList": "org_id,created_at"
+    },
+    {
+      "tableName": "kr_audit_logs",
+      "indexName": "kr_audit_target",
+      "nonUnique": "1",
+      "columnsList": "org_id,target_type,target_id"
+    },
+    {
+      "tableName": "kr_audit_logs",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_import_errors",
+      "indexName": "kr_import_error_job",
+      "nonUnique": "1",
+      "columnsList": "org_id,import_id"
+    },
+    {
+      "tableName": "kr_import_errors",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_attributions",
+      "indexName": "kr_attribution_estimate",
+      "nonUnique": "0",
+      "columnsList": "org_id,estimate_id"
+    },
+    {
+      "tableName": "kr_attributions",
+      "indexName": "kr_attribution_org_decided",
+      "nonUnique": "1",
+      "columnsList": "org_id,decided_at"
+    },
+    {
+      "tableName": "kr_attributions",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    },
+    {
+      "tableName": "kr_campaign_estimates",
+      "indexName": "kr_campaign_estimate_unique",
+      "nonUnique": "0",
+      "columnsList": "campaign_id,estimate_id"
+    },
+    {
+      "tableName": "kr_campaign_estimates",
+      "indexName": "kr_campaign_estimate_org",
+      "nonUnique": "1",
+      "columnsList": "org_id,campaign_id"
+    },
+    {
+      "tableName": "kr_campaign_estimates",
+      "indexName": "kr_campaign_estimate_estimate",
+      "nonUnique": "1",
+      "columnsList": "org_id,estimate_id"
+    },
+    {
+      "tableName": "kr_campaign_estimates",
+      "indexName": "PRIMARY",
+      "nonUnique": "0",
+      "columnsList": "id"
+    }
+  ],
+  "connectorDuplicateGroups": 0,
+  "preservedBrowserFixtures": [
+    {
+      "id": "est_b7172e40ed684debb408c62fc4734ae7",
+      "number": "COO-2026-5446-2"
+    },
+    {
+      "id": "est_c726eb090ede4fe99c71cf426c904039",
+      "number": "COO-2026-5446"
+    }
+  ]
+}

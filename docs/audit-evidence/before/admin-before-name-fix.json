@@ -1,0 +1,795 @@
+{
+  "generatedAt": "2026-12-03T12:25:14.380Z",
+  "results": [
+    {
+      "route": "/admin",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_1840df1634a64c398b40cd26f6463072",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "light",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_1840df1634a64c398b40cd26f6463072",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "light",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations/org_1840df1634a64c398b40cd26f6463072",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/users",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/system",
+      "theme": "light",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations/org_1840df1634a64c398b40cd26f6463072",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/users",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/system",
+      "theme": "light",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations/org_1840df1634a64c398b40cd26f6463072",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/users",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/system",
+      "theme": "light",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_1840df1634a64c398b40cd26f6463072",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "dark",
+      "width": 360,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/organizations/org_1840df1634a64c398b40cd26f6463072",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/users",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin/system",
+      "theme": "dark",
+      "width": 768,
+      "errors": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/admin",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations/org_1840df1634a64c398b40cd26f6463072",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/users",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/system",
+      "theme": "dark",
+      "width": 1280,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations/org_1840df1634a64c398b40cd26f6463072",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/users",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/system",
+      "theme": "dark",
+      "width": 1440,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/organizations/org_1840df1634a64c398b40cd26f6463072",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/users",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/admin/system",
+      "theme": "dark",
+      "width": 1920,
+      "errors": [],
+      "overflow": false,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".command-trigger"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

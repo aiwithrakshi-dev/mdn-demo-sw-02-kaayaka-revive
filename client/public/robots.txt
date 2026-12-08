@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api
+Disallow: /app
+Disallow: /admin
+Disallow: /q/
+Disallow: /unsubscribe/
+Disallow: /reset-password/
+Disallow: /invite/

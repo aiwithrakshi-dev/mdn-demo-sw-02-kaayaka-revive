@@ -1,0 +1,642 @@
+[
+  {
+    "route": "/app",
+    "theme": "light",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/analytics",
+    "theme": "light",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/estimates",
+    "theme": "light",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/customers",
+    "theme": "light",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/calls",
+    "theme": "light",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/sequences",
+    "theme": "light",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/campaigns",
+    "theme": "light",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/imports",
+    "theme": "light",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app",
+    "theme": "light",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/analytics",
+    "theme": "light",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/estimates",
+    "theme": "light",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/customers",
+    "theme": "light",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/calls",
+    "theme": "light",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/sequences",
+    "theme": "light",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/campaigns",
+    "theme": "light",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/imports",
+    "theme": "light",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app",
+    "theme": "light",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/analytics",
+    "theme": "light",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/estimates",
+    "theme": "light",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/customers",
+    "theme": "light",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/calls",
+    "theme": "light",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/sequences",
+    "theme": "light",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/campaigns",
+    "theme": "light",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/imports",
+    "theme": "light",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app",
+    "theme": "light",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/analytics",
+    "theme": "light",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/estimates",
+    "theme": "light",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/customers",
+    "theme": "light",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/calls",
+    "theme": "light",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/sequences",
+    "theme": "light",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/campaigns",
+    "theme": "light",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/imports",
+    "theme": "light",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app",
+    "theme": "light",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/analytics",
+    "theme": "light",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/estimates",
+    "theme": "light",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/customers",
+    "theme": "light",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/calls",
+    "theme": "light",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/sequences",
+    "theme": "light",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/campaigns",
+    "theme": "light",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/imports",
+    "theme": "light",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app",
+    "theme": "dark",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/analytics",
+    "theme": "dark",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/estimates",
+    "theme": "dark",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/customers",
+    "theme": "dark",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/calls",
+    "theme": "dark",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/sequences",
+    "theme": "dark",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/campaigns",
+    "theme": "dark",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/imports",
+    "theme": "dark",
+    "width": 360,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app",
+    "theme": "dark",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/analytics",
+    "theme": "dark",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/estimates",
+    "theme": "dark",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/customers",
+    "theme": "dark",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/calls",
+    "theme": "dark",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/sequences",
+    "theme": "dark",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/campaigns",
+    "theme": "dark",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/imports",
+    "theme": "dark",
+    "width": 768,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app",
+    "theme": "dark",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/analytics",
+    "theme": "dark",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/estimates",
+    "theme": "dark",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/customers",
+    "theme": "dark",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/calls",
+    "theme": "dark",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/sequences",
+    "theme": "dark",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/campaigns",
+    "theme": "dark",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/imports",
+    "theme": "dark",
+    "width": 1280,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app",
+    "theme": "dark",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/analytics",
+    "theme": "dark",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/estimates",
+    "theme": "dark",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/customers",
+    "theme": "dark",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/calls",
+    "theme": "dark",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/sequences",
+    "theme": "dark",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/campaigns",
+    "theme": "dark",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/imports",
+    "theme": "dark",
+    "width": 1440,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app",
+    "theme": "dark",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/analytics",
+    "theme": "dark",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/estimates",
+    "theme": "dark",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/customers",
+    "theme": "dark",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/calls",
+    "theme": "dark",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/sequences",
+    "theme": "dark",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/campaigns",
+    "theme": "dark",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "route": "/app/imports",
+    "theme": "dark",
+    "width": 1920,
+    "errors": [],
+    "overflow": false,
+    "violations": []
+  }
+]
